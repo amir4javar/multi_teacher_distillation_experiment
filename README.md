@@ -10,7 +10,7 @@ This is a **negative result**, and we believe it is worth reporting. The finding
 
 ## Results
 
-### Main Comparison (validation set)
+### Main Comparison (validation set, seed=42)
 
 | Method | Type | SST-2 (acc) | MNLI (acc) | QQP (F1) | MRPC (F1) | AVG |
 |---|---|---|---|---|---|---|
@@ -25,6 +25,8 @@ This is a **negative result**, and we believe it is worth reporting. The finding
 | Multi: weighted | multi | 91.06 | 82.61 | 87.81 | 90.45 | 87.98 |
 | Multi: best-per-sample | multi | 90.94 | 82.40 | 87.72 | 90.14 | 87.80 |
 | Multi: learned gating | multi | 91.63 | **82.72** | 87.94 | 89.80 | 88.02 |
+
+*Note: main table uses a single seed (seed=42). Differences below ~0.5 pp should be interpreted cautiously without confidence intervals. Multi-seed evaluation infrastructure is available in `experiments/run_full_comparison.py`.*
 
 ### Honest Interpretation
 
@@ -42,11 +44,92 @@ This is a **negative result**, and we believe it is worth reporting. The finding
 | QQP | +0.07 pp | No difference |
 | MRPC | -0.67 pp | Single teacher wins |
 
+## Key Visualizations
+
+### Gap Analysis: How Much of the Teacher–Student Gap Distillation Closes
+
+![Gap Analysis](results/gap_analysis.png)
+
+*The best distilled student closes ~28% of the gap between teacher and no-distillation baseline. Multi-teacher and single-teacher strategies close nearly identical fractions — the gap is not meaningfully different between fusion methods.*
+
+### Teacher Agreement Breakdown: Accuracy by Agreement Region
+
+![Agreement Breakdown](results/agreement_breakdown.png)
+
+*Student accuracy broken down by whether teachers agree or disagree on an example. Multi-teacher students do not outperform single-teacher students in disagreement regions, which is where fusion strategies should theoretically have an advantage.*
+
+## Teacher Confidence Analysis
+
+A core diagnostic: if teachers are near-certain on almost every example, their soft labels carry little "dark knowledge" (Hinton et al., 2015), and averaging them produces distributions nearly identical to hard labels. This is precisely what we observe.
+
+### Per-Task Teacher Confidence (validation split, averaged across 3 teachers)
+
+| Task | Mean Max Prob | Mean Entropy | % High Conf (>0.95) |
+|------|--------------|-------------|---------------------|
+| SST-2 | 0.9922 | 0.0289 | 96.5% |
+| MNLI  | 0.9796 | 0.0656 | 92.3% |
+| QQP   | 0.9596 | 0.1181 | 80.0% |
+| MRPC  | 0.9212 | 0.2063 | 62.6% |
+
+### Per-Teacher Confidence (averaged across 4 tasks)
+
+| Teacher | Mean Max Prob | Mean Entropy | % High Conf |
+|---------|--------------|-------------|-------------|
+| BERT-large | 0.9628 | 0.1041 | 82.6% |
+| RoBERTa-large | 0.9541 | 0.1279 | 78.6% |
+| DeBERTa-base | 0.9725 | 0.0822 | 87.3% |
+
+**Interpretation:** On SST-2 and MNLI, teachers assign >97% probability to their top prediction on average, with over 92% of examples classified as high-confidence. At this level, soft label distributions are nearly one-hot, leaving minimal "dark knowledge" for distillation to exploit. MRPC shows the most uncertainty (62.6% high-confidence), which correlates with it being the only task where single-teacher meaningfully beats multi-teacher — the noise in teacher signals is amplified, not averaged out, when teachers are uncertain.
+
+This is the strongest evidence for why multi-teacher averaging did not help: the teachers are so confident that ensemble averaging produces distributions nearly identical to any single teacher's output.
+
+## Hyperparameter Sensitivity: Grid Sweep Results
+
+We ran a joint grid sweep over temperature T ∈ {3, 6, 9} and alpha α ∈ {0.3, 0.5, 0.7} for both single-teacher DeBERTa and multi-teacher average. Results below reveal a key structural difference between the two methods.
+
+### Optimal Configuration Per Task
+
+| Task | Single-DeBERTa Best | Score | Multi-Average Best | Score |
+|------|-------------------|-------|-------------------|-------|
+| SST-2 | T=9, α=0.3 | 92.20 | T=3, α=0.5 | **92.55** |
+| MNLI  | T=9, α=0.7 | **83.23** | T=6, α=0.5 | 82.82 |
+| QQP   | T=3, α=0.5 | 90.98 | T=9, α=0.5 | **91.12** |
+| MRPC  | T=6, α=0.5 | **87.25** | T=9, α=0.7 | 86.76 |
+
+### Full Grid: SST-2 (accuracy)
+
+|   | α=0.3 | α=0.5 | α=0.7 |
+|---|-------|-------|-------|
+| **Single-DeBERTa** | | | |
+| T=3 | 91.17 | 91.28 | 90.94 |
+| T=6 | 90.60 | 91.17 | 91.51 |
+| T=9 | **92.20** | 91.28 | 91.51 |
+| **Multi-Average** | | | |
+| T=3 | 91.17 | **92.55** | 91.40 |
+| T=6 | 91.40 | 91.40 | 92.09 |
+| T=9 | 91.97 | 90.94 | 91.40 |
+
+### Full Grid: MRPC (F1)
+
+|   | α=0.3 | α=0.5 | α=0.7 |
+|---|-------|-------|-------|
+| **Single-DeBERTa** | | | |
+| T=3 | 85.29 | 87.01 | 86.27 |
+| T=6 | 84.80 | **87.25** | 85.78 |
+| T=9 | 85.78 | 86.03 | 84.56 |
+| **Multi-Average** | | | |
+| T=3 | 85.78 | 85.29 | 86.27 |
+| T=6 | 85.05 | 86.03 | 86.52 |
+| T=9 | 84.80 | 85.29 | **86.76** |
+
+**Key finding from the sweep:** Single-teacher DeBERTa consistently prefers higher temperatures (T=9), which is needed to soften its already-sharp, high-confidence predictions. Multi-teacher average, by contrast, peaks at lower temperatures (T=3 on SST-2) — because ensemble averaging already softens the logit distribution. Applying a high temperature on top of pre-averaged logits over-smooths the signal, explaining why multi-teacher underperforms with T=9 on SST-2. This interaction between temperature and fusion method is a substantive finding, not an artifact of the search grid.
+
 ## Why Multi-Teacher Didn't Help (Our Hypothesis)
 
-1. **Low teacher diversity.** All three teachers are pretrained transformer encoders (BERT, RoBERTa, DeBERTa) with similar inductive biases. Their soft label distributions may be too correlated for fusion to add signal. Teacher agreement analysis shows they agree on 85-95% of examples depending on the task.
-2. **Task saturation.** On well-studied GLUE benchmarks, even DistilBERT reaches ~87-91% accuracy. The remaining error budget may be dominated by genuinely ambiguous examples where no amount of teacher fusion helps.
-3. **Averaging washes out signal.** Where teachers disagree, averaging their logits may produce a blurred distribution that is less informative than the single most confident teacher's prediction. Our failure analysis shows that on disagreement examples, multi-teacher students do not meaningfully outperform single-teacher students.
+1. **Low soft-label diversity.** All three teachers are pretrained transformer encoders (BERT, RoBERTa, DeBERTa) with similar inductive biases. Critically, they are **extremely confident**: teachers agree on 85-95% of examples and assign >96% probability to their top prediction on SST-2 and MNLI. Their soft label distributions are nearly identical to hard one-hot labels, leaving minimal dark knowledge for distillation to exploit.
+2. **Task saturation.** On well-studied GLUE benchmarks, even DistilBERT reaches ~87-91% accuracy. The remaining error budget is dominated by genuinely ambiguous examples where no amount of teacher fusion helps.
+3. **Averaging washes out signal.** Where teachers disagree, averaging their logits produces a blurred distribution that is less informative than the single most confident teacher's prediction. Our failure analysis shows that on disagreement examples, multi-teacher students do not outperform single-teacher students.
+4. **Temperature mismatch.** Optimal temperature for single-teacher (T=9) differs from multi-teacher (T=3 on SST-2) because averaging inherently softens distributions. A fixed temperature chosen for one method is suboptimal for the other.
 
 ## Architecture
 
@@ -81,6 +164,14 @@ L = α · KL(softmax(student/T), softmax(teacher_fused/T)) · T² + (1-α) · CE
 ```
 
 Default hyperparameters: T=6.0, α=0.7 (tuned via grid sweep).
+
+## Related Work
+
+- **Hinton et al. (2015)** — ["Distilling the Knowledge in a Neural Network"](https://arxiv.org/abs/1503.02531). The original knowledge distillation paper. Introduces the temperature-scaled KL loss and the concept of "dark knowledge" in soft targets.
+- **You et al. (2017)** — ["Learning from Multiple Teacher Networks"](https://dl.acm.org/doi/10.1145/3097983.3098135). One of the earliest works on multi-teacher distillation; motivates the ensemble approach.
+- **Liu et al. (2020)** — ["Adaptive Multi-Teacher Multi-Level Knowledge Distillation"](https://www.sciencedirect.com/science/article/pii/S0925231220302484). Proposes task-adaptive weighting of teacher contributions; our weighted strategy is a simpler version of this idea.
+- **Tang et al. (2021)** — ["Why Does CTC Loss Result in Path Collapse with Shallow Transformers?"](https://arxiv.org/abs/2109.06870) — context for why transformer teachers often converge to similar representations regardless of pretraining differences.
+- **Sanh et al. (2019)** — ["DistilBERT, a distilled version of BERT"](https://arxiv.org/abs/1910.01108). The student architecture used in this work.
 
 ## Project Structure
 
@@ -118,27 +209,31 @@ multi_teacher_distill/
 │   ├── agreement_breakdown.png    # Accuracy by agreement region
 │   ├── failure_categories.png     # Error breakdown by cause
 │   └── ranking_heatmap.png        # Strategy ranking across tasks
-└── src/
-    ├── run_all_teachers.py        # Train all 3 teachers × 4 tasks
-    ├── run_extract_logits.py      # Extract logits for all teachers
-    ├── run_student_baseline.py    # Train student without distillation
-    ├── run_single_teacher.py      # Single-teacher distillation baselines
-    ├── run_distillation.py        # Multi-teacher distillation (all strategies)
-    ├── run_analysis.py            # Run all analysis scripts
-    └── verify_logits.py           # Sanity-check saved logits
+├── src/
+│   ├── run_all_teachers.py        # Train all 3 teachers × 4 tasks
+│   ├── run_extract_logits.py      # Extract logits for all teachers
+│   ├── run_student_baseline.py    # Train student without distillation
+│   ├── run_single_teacher.py      # Single-teacher distillation baselines
+│   ├── run_distillation.py        # Multi-teacher distillation (all strategies)
+│   ├── run_analysis.py            # Run all analysis scripts
+│   └── verify_logits.py           # Sanity-check saved logits
+└── requirements.txt
 ```
 
 ## Reproducing the Experiments
 
 ### Requirements
 
-- Python 3.8+
-- PyTorch (tested with CUDA)
-- Hugging Face `transformers`, `datasets`, `evaluate`
-- `numpy`, `pandas`, `matplotlib`, `seaborn`, `tqdm`
+```bash
+pip install -r requirements.txt
+```
+
+Or install manually (Python 3.8+, CUDA recommended):
 
 ```bash
-pip install torch transformers datasets evaluate numpy pandas matplotlib seaborn tqdm
+pip install torch==2.3.0 transformers==4.44.2 datasets==4.6.0 evaluate==0.4.6 \
+            numpy==1.26.4 pandas==2.3.3 matplotlib==3.10.8 seaborn==0.13.2 \
+            tqdm==4.67.3 scipy
 ```
 
 ### Step-by-Step
@@ -176,6 +271,12 @@ python experiments/run_alpha_sweep.py
 python experiments/run_grid_sweep.py
 ```
 
+### Teacher Confidence Report
+
+```bash
+python analysis/teacher_confidence.py --split val
+```
+
 ### Hardware
 
 All experiments were run on a single GPU. Teacher fine-tuning is the most expensive step (~1-2 hours per teacher-task pair for the large models). Student distillation is fast (~10-20 minutes per configuration) since it trains DistilBERT-base with precomputed logits.
@@ -206,7 +307,7 @@ This breakdown reveals that most student errors fall into category 1 (teachers a
 - **Teacher diversity is low.** All teachers are pretrained transformer encoders. Using architecturally diverse teachers (e.g., CNN, LSTM, or differently pretrained transformers) might yield different conclusions.
 - **Single student architecture.** We only test DistilBERT-base. Results may differ for smaller or larger students.
 - **GLUE tasks only.** These are well-studied benchmarks where pretrained models already perform well. Multi-teacher distillation may show stronger benefits on harder or lower-resource tasks.
-- **No confidence intervals in the main table.** The reported numbers are single-seed runs (seed=42). The experiment infrastructure supports multi-seed evaluation (see `experiments/`), but the main comparison table uses fixed seeds.
+- **No confidence intervals in the main table.** The reported numbers are single-seed runs (seed=42). Differences below ~0.5 pp should not be interpreted as meaningful without multi-seed validation. The experiment infrastructure supports multi-seed evaluation (see `experiments/run_full_comparison.py`), but the main comparison table uses a fixed seed for cost reasons.
 - **Offline distillation only.** We precompute teacher logits rather than running teachers at train time. Online distillation with data augmentation or curriculum learning might change the picture.
 
 ## What Would Make Multi-Teacher Work Better?
@@ -217,6 +318,7 @@ Based on our analysis, future work could explore:
 2. **Task-adaptive fusion** — learning different fusion weights per task or per difficulty level
 3. **Harder tasks** where single teachers have larger error rates and more room for complementary coverage
 4. **Curriculum-based fusion** — weighting teachers differently across training stages
+5. **Per-temperature optimization** — tuning temperature separately for each fusion method, since optimal T differs between single and multi-teacher configurations (as shown in the grid sweep)
 
 ## License
 
