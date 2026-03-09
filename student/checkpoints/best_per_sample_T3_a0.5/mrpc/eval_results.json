@@ -1,0 +1,9 @@
+{
+  "task": "mrpc",
+  "strategy": "best_per_sample",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 4,
+  "accuracy": 0.8578431372549019,
+  "f1": 0.9013605442176871
+}

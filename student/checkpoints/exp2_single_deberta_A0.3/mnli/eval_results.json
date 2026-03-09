@@ -1,0 +1,8 @@
+{
+  "task": "mnli",
+  "strategy": "exp2_single_deberta_A0.3",
+  "temperature": 6.0,
+  "alpha": 0.3,
+  "best_epoch": 5,
+  "accuracy": 0.829648497198166
+}

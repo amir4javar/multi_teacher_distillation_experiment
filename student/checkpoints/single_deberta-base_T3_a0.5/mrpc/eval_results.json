@@ -1,0 +1,9 @@
+{
+  "task": "mrpc",
+  "strategy": "single_deberta-base",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 3,
+  "accuracy": 0.8700980392156863,
+  "f1": 0.9112227805695142
+}

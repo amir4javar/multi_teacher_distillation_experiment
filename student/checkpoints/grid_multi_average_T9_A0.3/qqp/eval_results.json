@@ -1,0 +1,9 @@
+{
+  "task": "qqp",
+  "strategy": "grid_multi_average_T9_A0.3",
+  "temperature": 9,
+  "alpha": 0.3,
+  "best_epoch": 4,
+  "accuracy": 0.908088053425674,
+  "f1": 0.8776021080368906
+}

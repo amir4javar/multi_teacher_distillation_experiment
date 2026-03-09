@@ -1,0 +1,9 @@
+{
+  "task": "mrpc",
+  "strategy": "single_bert-large",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 4,
+  "accuracy": 0.8529411764705882,
+  "f1": 0.898989898989899
+}

@@ -1,0 +1,104 @@
+{
+  "single_bert-large/sst2": {
+    "task": "sst2",
+    "strategy": "single_bert-large",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 4,
+    "accuracy": 0.9139908256880734
+  },
+  "single_roberta-large/sst2": {
+    "task": "sst2",
+    "strategy": "single_roberta-large",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 4,
+    "accuracy": 0.9094036697247706
+  },
+  "single_deberta-base/sst2": {
+    "task": "sst2",
+    "strategy": "single_deberta-base",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 3,
+    "accuracy": 0.9128440366972477
+  },
+  "single_bert-large/mnli": {
+    "task": "mnli",
+    "strategy": "single_bert-large",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 5,
+    "accuracy": 0.8239429444727457
+  },
+  "single_roberta-large/mnli": {
+    "task": "mnli",
+    "strategy": "single_roberta-large",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 4,
+    "accuracy": 0.8269994905756495
+  },
+  "single_deberta-base/mnli": {
+    "task": "mnli",
+    "strategy": "single_deberta-base",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 5,
+    "accuracy": 0.8266938359653592
+  },
+  "single_bert-large/qqp": {
+    "task": "qqp",
+    "strategy": "single_bert-large",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 5,
+    "accuracy": 0.9076923076923077,
+    "f1": 0.8757408270626623
+  },
+  "single_roberta-large/qqp": {
+    "task": "qqp",
+    "strategy": "single_roberta-large",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 5,
+    "accuracy": 0.9050952263170913,
+    "f1": 0.8721383584924522
+  },
+  "single_deberta-base/qqp": {
+    "task": "qqp",
+    "strategy": "single_deberta-base",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 5,
+    "accuracy": 0.9097947069008162,
+    "f1": 0.8786800172981604
+  },
+  "single_bert-large/mrpc": {
+    "task": "mrpc",
+    "strategy": "single_bert-large",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 4,
+    "accuracy": 0.8529411764705882,
+    "f1": 0.898989898989899
+  },
+  "single_roberta-large/mrpc": {
+    "task": "mrpc",
+    "strategy": "single_roberta-large",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 4,
+    "accuracy": 0.8651960784313726,
+    "f1": 0.907563025210084
+  },
+  "single_deberta-base/mrpc": {
+    "task": "mrpc",
+    "strategy": "single_deberta-base",
+    "temperature": 3.0,
+    "alpha": 0.5,
+    "best_epoch": 3,
+    "accuracy": 0.8700980392156863,
+    "f1": 0.9112227805695142
+  }
+}

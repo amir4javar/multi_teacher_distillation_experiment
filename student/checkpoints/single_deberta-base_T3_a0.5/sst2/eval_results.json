@@ -1,0 +1,8 @@
+{
+  "task": "sst2",
+  "strategy": "single_deberta-base",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 3,
+  "accuracy": 0.9128440366972477
+}

@@ -1,0 +1,9 @@
+{
+  "task": "mrpc",
+  "strategy": "grid_single_deberta_T20_A0.5",
+  "temperature": 20,
+  "alpha": 0.5,
+  "best_epoch": 4,
+  "accuracy": 0.8627450980392157,
+  "f1": 0.9060402684563759
+}

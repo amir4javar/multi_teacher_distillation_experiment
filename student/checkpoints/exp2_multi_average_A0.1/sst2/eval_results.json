@@ -1,0 +1,8 @@
+{
+  "task": "sst2",
+  "strategy": "exp2_multi_average_A0.1",
+  "temperature": 6.0,
+  "alpha": 0.1,
+  "best_epoch": 1,
+  "accuracy": 0.908256880733945
+}

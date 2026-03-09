@@ -1,0 +1,2089 @@
+
+======================================================================
+  GRID SWEEP: temperature × alpha
+  Tasks:        ['sst2', 'mnli', 'qqp', 'mrpc']
+  Configs:      ['single_deberta', 'multi_average']
+  Temperatures: [3, 6, 9]
+  Alphas:       [0.3, 0.5, 0.7]
+  Total runs:   72
+======================================================================
+
+
+############################################################
+#  Grid [1/72] | sst2 | single_deberta | T=3 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.3 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=3, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.5587  accuracy=0.9071  best=0.9071 (ep 1) *
+  Epoch 2/5  loss=0.2224  accuracy=0.9083  best=0.9083 (ep 2) *
+  Epoch 3/5  loss=0.1247  accuracy=0.9083  best=0.9083 (ep 2)
+  Epoch 4/5  loss=0.0802  accuracy=0.9117  best=0.9117 (ep 4) *
+  Epoch 5/5  loss=0.0520  accuracy=0.9117  best=0.9117 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9117)
+  Final validation accuracy: 0.9117
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.3/sst2/
+
+  >> sst2/single_deberta/T3_A0.3: accuracy=0.9117
+
+############################################################
+#  Grid [2/72] | sst2 | single_deberta | T=3 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.5 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=3, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.7268  accuracy=0.9002  best=0.9002 (ep 1) *
+  Epoch 2/5  loss=0.2671  accuracy=0.9094  best=0.9094 (ep 2) *
+  Epoch 3/5  loss=0.1448  accuracy=0.9128  best=0.9128 (ep 3) *
+  Epoch 4/5  loss=0.0884  accuracy=0.9071  best=0.9128 (ep 3)
+  Epoch 5/5  loss=0.0589  accuracy=0.9128  best=0.9128 (ep 3)
+
+  Restoring best model from epoch 3 (accuracy=0.9128)
+  Final validation accuracy: 0.9128
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.5/sst2/
+
+  >> sst2/single_deberta/T3_A0.5: accuracy=0.9128
+
+############################################################
+#  Grid [3/72] | sst2 | single_deberta | T=3 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.7 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=3, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.8957  accuracy=0.9060  best=0.9060 (ep 1) *
+  Epoch 2/5  loss=0.3101  accuracy=0.8979  best=0.9060 (ep 1)
+  Epoch 3/5  loss=0.1711  accuracy=0.9025  best=0.9060 (ep 1)
+  Epoch 4/5  loss=0.0998  accuracy=0.9060  best=0.9060 (ep 1)
+  Epoch 5/5  loss=0.0612  accuracy=0.9094  best=0.9094 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9094)
+  Final validation accuracy: 0.9094
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.7/sst2/
+
+  >> sst2/single_deberta/T3_A0.7: accuracy=0.9094
+
+############################################################
+#  Grid [4/72] | sst2 | single_deberta | T=6 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.3 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.7479  accuracy=0.9060  best=0.9060 (ep 1) *
+  Epoch 2/5  loss=0.2714  accuracy=0.9048  best=0.9060 (ep 1)
+  Epoch 3/5  loss=0.1536  accuracy=0.9060  best=0.9060 (ep 1)
+  Epoch 4/5  loss=0.0948  accuracy=0.9037  best=0.9060 (ep 1)
+  Epoch 5/5  loss=0.0639  accuracy=0.9037  best=0.9060 (ep 1)
+
+  Restoring best model from epoch 1 (accuracy=0.9060)
+  Final validation accuracy: 0.9060
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.3/sst2/
+
+  >> sst2/single_deberta/T6_A0.3: accuracy=0.9060
+
+############################################################
+#  Grid [5/72] | sst2 | single_deberta | T=6 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.5 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.0217  accuracy=0.9071  best=0.9071 (ep 1) *
+  Epoch 2/5  loss=0.3541  accuracy=0.9014  best=0.9071 (ep 1)
+  Epoch 3/5  loss=0.1901  accuracy=0.9083  best=0.9083 (ep 3) *
+  Epoch 4/5  loss=0.1154  accuracy=0.9060  best=0.9083 (ep 3)
+  Epoch 5/5  loss=0.0762  accuracy=0.9117  best=0.9117 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9117)
+  Final validation accuracy: 0.9117
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.5/sst2/
+
+  >> sst2/single_deberta/T6_A0.5: accuracy=0.9117
+
+############################################################
+#  Grid [6/72] | sst2 | single_deberta | T=6 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.7 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.2912  accuracy=0.9060  best=0.9060 (ep 1) *
+  Epoch 2/5  loss=0.4169  accuracy=0.9014  best=0.9060 (ep 1)
+  Epoch 3/5  loss=0.2192  accuracy=0.9117  best=0.9117 (ep 3) *
+  Epoch 4/5  loss=0.1307  accuracy=0.9151  best=0.9151 (ep 4) *
+  Epoch 5/5  loss=0.0819  accuracy=0.9117  best=0.9151 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9151)
+  Final validation accuracy: 0.9151
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.7/sst2/
+
+  >> sst2/single_deberta/T6_A0.7: accuracy=0.9151
+
+############################################################
+#  Grid [7/72] | sst2 | single_deberta | T=9 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.3 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=9, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.8012  accuracy=0.8956  best=0.8956 (ep 1) *
+  Epoch 2/5  loss=0.2903  accuracy=0.9083  best=0.9083 (ep 2) *
+  Epoch 3/5  loss=0.1604  accuracy=0.9071  best=0.9083 (ep 2)
+  Epoch 4/5  loss=0.1051  accuracy=0.9220  best=0.9220 (ep 4) *
+  Epoch 5/5  loss=0.0679  accuracy=0.9186  best=0.9220 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9220)
+  Final validation accuracy: 0.9220
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.3/sst2/
+
+  >> sst2/single_deberta/T9_A0.3: accuracy=0.9220
+
+############################################################
+#  Grid [8/72] | sst2 | single_deberta | T=9 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.5 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=9, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.1102  accuracy=0.9071  best=0.9071 (ep 1) *
+  Epoch 2/5  loss=0.3769  accuracy=0.9037  best=0.9071 (ep 1)
+  Epoch 3/5  loss=0.2037  accuracy=0.9025  best=0.9071 (ep 1)
+  Epoch 4/5  loss=0.1267  accuracy=0.9106  best=0.9106 (ep 4) *
+  Epoch 5/5  loss=0.0808  accuracy=0.9128  best=0.9128 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9128)
+  Final validation accuracy: 0.9128
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.5/sst2/
+
+  >> sst2/single_deberta/T9_A0.5: accuracy=0.9128
+
+############################################################
+#  Grid [9/72] | sst2 | single_deberta | T=9 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.7 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=9, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.4057  accuracy=0.8991  best=0.8991 (ep 1) *
+  Epoch 2/5  loss=0.4547  accuracy=0.9151  best=0.9151 (ep 2) *
+  Epoch 3/5  loss=0.2351  accuracy=0.9094  best=0.9151 (ep 2)
+  Epoch 4/5  loss=0.1402  accuracy=0.9117  best=0.9151 (ep 2)
+  Epoch 5/5  loss=0.0884  accuracy=0.9117  best=0.9151 (ep 2)
+
+  Restoring best model from epoch 2 (accuracy=0.9151)
+  Final validation accuracy: 0.9151
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.7/sst2/
+
+  >> sst2/single_deberta/T9_A0.7: accuracy=0.9151
+
+############################################################
+#  Grid [10/72] | sst2 | multi_average | T=3 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.3 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=3, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.5267  accuracy=0.9106  best=0.9106 (ep 1) *
+  Epoch 2/5  loss=0.2056  accuracy=0.8979  best=0.9106 (ep 1)
+  Epoch 3/5  loss=0.1144  accuracy=0.9083  best=0.9106 (ep 1)
+  Epoch 4/5  loss=0.0708  accuracy=0.9094  best=0.9106 (ep 1)
+  Epoch 5/5  loss=0.0441  accuracy=0.9117  best=0.9117 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9117)
+  Final validation accuracy: 0.9117
+  Saved to student/checkpoints/grid_multi_average_T3_A0.3/sst2/
+
+  >> sst2/multi_average/T3_A0.3: accuracy=0.9117
+
+############################################################
+#  Grid [11/72] | sst2 | multi_average | T=3 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.5 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=3, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.6714  accuracy=0.8979  best=0.8979 (ep 1) *
+  Epoch 2/5  loss=0.2398  accuracy=0.8922  best=0.8979 (ep 1)
+  Epoch 3/5  loss=0.1299  accuracy=0.9083  best=0.9083 (ep 3) *
+  Epoch 4/5  loss=0.0785  accuracy=0.9186  best=0.9186 (ep 4) *
+  Epoch 5/5  loss=0.0483  accuracy=0.9255  best=0.9255 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9255)
+  Final validation accuracy: 0.9255
+  Saved to student/checkpoints/grid_multi_average_T3_A0.5/sst2/
+
+  >> sst2/multi_average/T3_A0.5: accuracy=0.9255
+
+############################################################
+#  Grid [12/72] | sst2 | multi_average | T=3 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.7 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=3, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.8174  accuracy=0.9071  best=0.9071 (ep 1) *
+  Epoch 2/5  loss=0.2775  accuracy=0.9014  best=0.9071 (ep 1)
+  Epoch 3/5  loss=0.1465  accuracy=0.9106  best=0.9106 (ep 3) *
+  Epoch 4/5  loss=0.0863  accuracy=0.9140  best=0.9140 (ep 4) *
+  Epoch 5/5  loss=0.0508  accuracy=0.9117  best=0.9140 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9140)
+  Final validation accuracy: 0.9140
+  Saved to student/checkpoints/grid_multi_average_T3_A0.7/sst2/
+
+  >> sst2/multi_average/T3_A0.7: accuracy=0.9140
+
+############################################################
+#  Grid [13/72] | sst2 | multi_average | T=6 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.3 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.6713  accuracy=0.9083  best=0.9083 (ep 1) *
+  Epoch 2/5  loss=0.2495  accuracy=0.9117  best=0.9117 (ep 2) *
+  Epoch 3/5  loss=0.1372  accuracy=0.9117  best=0.9117 (ep 2)
+  Epoch 4/5  loss=0.0848  accuracy=0.9140  best=0.9140 (ep 4) *
+  Epoch 5/5  loss=0.0555  accuracy=0.9117  best=0.9140 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9140)
+  Final validation accuracy: 0.9140
+  Saved to student/checkpoints/grid_multi_average_T6_A0.3/sst2/
+
+  >> sst2/multi_average/T6_A0.3: accuracy=0.9140
+
+############################################################
+#  Grid [14/72] | sst2 | multi_average | T=6 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.5 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.9069  accuracy=0.8991  best=0.8991 (ep 1) *
+  Epoch 2/5  loss=0.3081  accuracy=0.9048  best=0.9048 (ep 2) *
+  Epoch 3/5  loss=0.1593  accuracy=0.9140  best=0.9140 (ep 3) *
+  Epoch 4/5  loss=0.0992  accuracy=0.9106  best=0.9140 (ep 3)
+  Epoch 5/5  loss=0.0608  accuracy=0.9106  best=0.9140 (ep 3)
+
+  Restoring best model from epoch 3 (accuracy=0.9140)
+  Final validation accuracy: 0.9140
+  Saved to student/checkpoints/grid_multi_average_T6_A0.5/sst2/
+
+  >> sst2/multi_average/T6_A0.5: accuracy=0.9140
+
+############################################################
+#  Grid [15/72] | sst2 | multi_average | T=6 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.7 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.1328  accuracy=0.9094  best=0.9094 (ep 1) *
+  Epoch 2/5  loss=0.3592  accuracy=0.9048  best=0.9094 (ep 1)
+  Epoch 3/5  loss=0.1867  accuracy=0.9106  best=0.9106 (ep 3) *
+  Epoch 4/5  loss=0.1092  accuracy=0.9083  best=0.9106 (ep 3)
+  Epoch 5/5  loss=0.0635  accuracy=0.9209  best=0.9209 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9209)
+  Final validation accuracy: 0.9209
+  Saved to student/checkpoints/grid_multi_average_T6_A0.7/sst2/
+
+  >> sst2/multi_average/T6_A0.7: accuracy=0.9209
+
+############################################################
+#  Grid [16/72] | sst2 | multi_average | T=9 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.3 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=9, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.7136  accuracy=0.9025  best=0.9025 (ep 1) *
+  Epoch 2/5  loss=0.2566  accuracy=0.9037  best=0.9037 (ep 2) *
+  Epoch 3/5  loss=0.1459  accuracy=0.9002  best=0.9037 (ep 2)
+  Epoch 4/5  loss=0.0866  accuracy=0.9197  best=0.9197 (ep 4) *
+  Epoch 5/5  loss=0.0553  accuracy=0.9094  best=0.9197 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9197)
+  Final validation accuracy: 0.9197
+  Saved to student/checkpoints/grid_multi_average_T9_A0.3/sst2/
+
+  >> sst2/multi_average/T9_A0.3: accuracy=0.9197
+
+############################################################
+#  Grid [17/72] | sst2 | multi_average | T=9 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.5 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=9, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.9715  accuracy=0.9037  best=0.9037 (ep 1) *
+  Epoch 2/5  loss=0.3249  accuracy=0.9083  best=0.9083 (ep 2) *
+  Epoch 3/5  loss=0.1740  accuracy=0.9025  best=0.9083 (ep 2)
+  Epoch 4/5  loss=0.1045  accuracy=0.9025  best=0.9083 (ep 2)
+  Epoch 5/5  loss=0.0647  accuracy=0.9094  best=0.9094 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9094)
+  Final validation accuracy: 0.9094
+  Saved to student/checkpoints/grid_multi_average_T9_A0.5/sst2/
+
+  >> sst2/multi_average/T9_A0.5: accuracy=0.9094
+
+############################################################
+#  Grid [18/72] | sst2 | multi_average | T=9 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.7 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=9, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.2193  accuracy=0.9117  best=0.9117 (ep 1) *
+  Epoch 2/5  loss=0.3825  accuracy=0.9025  best=0.9117 (ep 1)
+  Epoch 3/5  loss=0.1960  accuracy=0.9060  best=0.9117 (ep 1)
+  Epoch 4/5  loss=0.1150  accuracy=0.9094  best=0.9117 (ep 1)
+  Epoch 5/5  loss=0.0696  accuracy=0.9140  best=0.9140 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9140)
+  Final validation accuracy: 0.9140
+  Saved to student/checkpoints/grid_multi_average_T9_A0.7/sst2/
+
+  >> sst2/multi_average/T9_A0.7: accuracy=0.9140
+
+############################################################
+#  Grid [19/72] | mnli | single_deberta | T=3 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.3 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=3, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.2274  accuracy=0.8008  best=0.8008 (ep 1) *
+  Epoch 2/5  loss=0.7766  accuracy=0.8155  best=0.8155 (ep 2) *
+  Epoch 3/5  loss=0.5131  accuracy=0.8204  best=0.8204 (ep 3) *
+  Epoch 4/5  loss=0.3303  accuracy=0.8256  best=0.8256 (ep 4) *
+  Epoch 5/5  loss=0.2194  accuracy=0.8252  best=0.8256 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.8256)
+  Final validation accuracy: 0.8256
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.3/mnli/
+
+  >> mnli/single_deberta/T3_A0.3: accuracy=0.8256
+
+############################################################
+#  Grid [20/72] | mnli | single_deberta | T=3 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.5 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=3, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.5679  accuracy=0.7942  best=0.7942 (ep 1) *
+  Epoch 2/5  loss=0.9566  accuracy=0.8186  best=0.8186 (ep 2) *
+  Epoch 3/5  loss=0.6233  accuracy=0.8233  best=0.8233 (ep 3) *
+  Epoch 4/5  loss=0.3996  accuracy=0.8239  best=0.8239 (ep 4) *
+  Epoch 5/5  loss=0.2665  accuracy=0.8267  best=0.8267 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8267)
+  Final validation accuracy: 0.8267
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.5/mnli/
+
+  >> mnli/single_deberta/T3_A0.5: accuracy=0.8267
+
+############################################################
+#  Grid [21/72] | mnli | single_deberta | T=3 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.7 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=3, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.8945  accuracy=0.7963  best=0.7963 (ep 1) *
+  Epoch 2/5  loss=1.1228  accuracy=0.8175  best=0.8175 (ep 2) *
+  Epoch 3/5  loss=0.7220  accuracy=0.8209  best=0.8209 (ep 3) *
+  Epoch 4/5  loss=0.4587  accuracy=0.8226  best=0.8226 (ep 4) *
+  Epoch 5/5  loss=0.3020  accuracy=0.8272  best=0.8272 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8272)
+  Final validation accuracy: 0.8272
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.7/mnli/
+
+  >> mnli/single_deberta/T3_A0.7: accuracy=0.8272
+
+############################################################
+#  Grid [22/72] | mnli | single_deberta | T=6 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.3 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.4580  accuracy=0.7917  best=0.7917 (ep 1) *
+  Epoch 2/5  loss=0.9015  accuracy=0.8148  best=0.8148 (ep 2) *
+  Epoch 3/5  loss=0.5955  accuracy=0.8231  best=0.8231 (ep 3) *
+  Epoch 4/5  loss=0.3888  accuracy=0.8286  best=0.8286 (ep 4) *
+  Epoch 5/5  loss=0.2644  accuracy=0.8296  best=0.8296 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8296)
+  Final validation accuracy: 0.8296
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.3/mnli/
+
+  >> mnli/single_deberta/T6_A0.3: accuracy=0.8296
+
+############################################################
+#  Grid [23/72] | mnli | single_deberta | T=6 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.5 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.9224  accuracy=0.7933  best=0.7933 (ep 1) *
+  Epoch 2/5  loss=1.1400  accuracy=0.8187  best=0.8187 (ep 2) *
+  Epoch 3/5  loss=0.7463  accuracy=0.8210  best=0.8210 (ep 3) *
+  Epoch 4/5  loss=0.4881  accuracy=0.8289  best=0.8289 (ep 4) *
+  Epoch 5/5  loss=0.3318  accuracy=0.8309  best=0.8309 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8309)
+  Final validation accuracy: 0.8309
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.5/mnli/
+
+  >> mnli/single_deberta/T6_A0.5: accuracy=0.8309
+
+############################################################
+#  Grid [24/72] | mnli | single_deberta | T=6 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.7 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=2.3733  accuracy=0.7968  best=0.7968 (ep 1) *
+  Epoch 2/5  loss=1.3786  accuracy=0.8167  best=0.8167 (ep 2) *
+  Epoch 3/5  loss=0.8930  accuracy=0.8236  best=0.8236 (ep 3) *
+  Epoch 4/5  loss=0.5811  accuracy=0.8321  best=0.8321 (ep 4) *
+  Epoch 5/5  loss=0.3904  accuracy=0.8312  best=0.8321 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.8321)
+  Final validation accuracy: 0.8321
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.7/mnli/
+
+  >> mnli/single_deberta/T6_A0.7: accuracy=0.8321
+
+############################################################
+#  Grid [25/72] | mnli | single_deberta | T=9 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.3 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=9, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.4854  accuracy=0.7970  best=0.7970 (ep 1) *
+  Epoch 2/5  loss=0.9132  accuracy=0.8144  best=0.8144 (ep 2) *
+  Epoch 3/5  loss=0.6073  accuracy=0.8207  best=0.8207 (ep 3) *
+  Epoch 4/5  loss=0.3980  accuracy=0.8284  best=0.8284 (ep 4) *
+  Epoch 5/5  loss=0.2722  accuracy=0.8289  best=0.8289 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8289)
+  Final validation accuracy: 0.8289
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.3/mnli/
+
+  >> mnli/single_deberta/T9_A0.3: accuracy=0.8289
+
+############################################################
+#  Grid [26/72] | mnli | single_deberta | T=9 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.5 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=9, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.9640  accuracy=0.8007  best=0.8007 (ep 1) *
+  Epoch 2/5  loss=1.1622  accuracy=0.8142  best=0.8142 (ep 2) *
+  Epoch 3/5  loss=0.7638  accuracy=0.8278  best=0.8278 (ep 3) *
+  Epoch 4/5  loss=0.5007  accuracy=0.8289  best=0.8289 (ep 4) *
+  Epoch 5/5  loss=0.3429  accuracy=0.8315  best=0.8315 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8315)
+  Final validation accuracy: 0.8315
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.5/mnli/
+
+  >> mnli/single_deberta/T9_A0.5: accuracy=0.8315
+
+############################################################
+#  Grid [27/72] | mnli | single_deberta | T=9 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.7 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=9, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=2.4280  accuracy=0.7945  best=0.7945 (ep 1) *
+  Epoch 2/5  loss=1.4074  accuracy=0.8136  best=0.8136 (ep 2) *
+  Epoch 3/5  loss=0.9128  accuracy=0.8246  best=0.8246 (ep 3) *
+  Epoch 4/5  loss=0.5937  accuracy=0.8299  best=0.8299 (ep 4) *
+  Epoch 5/5  loss=0.4078  accuracy=0.8323  best=0.8323 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8323)
+  Final validation accuracy: 0.8323
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.7/mnli/
+
+  >> mnli/single_deberta/T9_A0.7: accuracy=0.8323
+
+############################################################
+#  Grid [28/72] | mnli | multi_average | T=3 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.3 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=3, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.2551  accuracy=0.7940  best=0.7940 (ep 1) *
+  Epoch 2/5  loss=0.7986  accuracy=0.8148  best=0.8148 (ep 2) *
+  Epoch 3/5  loss=0.5266  accuracy=0.8193  best=0.8193 (ep 3) *
+  Epoch 4/5  loss=0.3315  accuracy=0.8251  best=0.8251 (ep 4) *
+  Epoch 5/5  loss=0.2147  accuracy=0.8244  best=0.8251 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.8251)
+  Final validation accuracy: 0.8251
+  Saved to student/checkpoints/grid_multi_average_T3_A0.3/mnli/
+
+  >> mnli/multi_average/T3_A0.3: accuracy=0.8251
+
+############################################################
+#  Grid [29/72] | mnli | multi_average | T=3 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.5 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=3, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.6089  accuracy=0.7893  best=0.7893 (ep 1) *
+  Epoch 2/5  loss=0.9897  accuracy=0.8147  best=0.8147 (ep 2) *
+  Epoch 3/5  loss=0.6408  accuracy=0.8216  best=0.8216 (ep 3) *
+  Epoch 4/5  loss=0.4004  accuracy=0.8261  best=0.8261 (ep 4) *
+  Epoch 5/5  loss=0.2612  accuracy=0.8270  best=0.8270 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8270)
+  Final validation accuracy: 0.8270
+  Saved to student/checkpoints/grid_multi_average_T3_A0.5/mnli/
+
+  >> mnli/multi_average/T3_A0.5: accuracy=0.8270
+
+############################################################
+#  Grid [30/72] | mnli | multi_average | T=3 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.7 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=3, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.9511  accuracy=0.7937  best=0.7937 (ep 1) *
+  Epoch 2/5  loss=1.1729  accuracy=0.8149  best=0.8149 (ep 2) *
+  Epoch 3/5  loss=0.7532  accuracy=0.8186  best=0.8186 (ep 3) *
+  Epoch 4/5  loss=0.4727  accuracy=0.8251  best=0.8251 (ep 4) *
+  Epoch 5/5  loss=0.3051  accuracy=0.8274  best=0.8274 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8274)
+  Final validation accuracy: 0.8274
+  Saved to student/checkpoints/grid_multi_average_T3_A0.7/mnli/
+
+  >> mnli/multi_average/T3_A0.7: accuracy=0.8274
+
+############################################################
+#  Grid [31/72] | mnli | multi_average | T=6 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.3 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.4867  accuracy=0.8001  best=0.8001 (ep 1) *
+  Epoch 2/5  loss=0.9251  accuracy=0.8143  best=0.8143 (ep 2) *
+  Epoch 3/5  loss=0.6088  accuracy=0.8200  best=0.8200 (ep 3) *
+  Epoch 4/5  loss=0.3901  accuracy=0.8238  best=0.8238 (ep 4) *
+  Epoch 5/5  loss=0.2577  accuracy=0.8238  best=0.8238 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.8238)
+  Final validation accuracy: 0.8238
+  Saved to student/checkpoints/grid_multi_average_T6_A0.3/mnli/
+
+  >> mnli/multi_average/T6_A0.3: accuracy=0.8238
+
+############################################################
+#  Grid [32/72] | mnli | multi_average | T=6 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.5 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.9708  accuracy=0.7932  best=0.7932 (ep 1) *
+  Epoch 2/5  loss=1.1797  accuracy=0.8151  best=0.8151 (ep 2) *
+  Epoch 3/5  loss=0.7679  accuracy=0.8231  best=0.8231 (ep 3) *
+  Epoch 4/5  loss=0.4954  accuracy=0.8237  best=0.8237 (ep 4) *
+  Epoch 5/5  loss=0.3273  accuracy=0.8282  best=0.8282 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8282)
+  Final validation accuracy: 0.8282
+  Saved to student/checkpoints/grid_multi_average_T6_A0.5/mnli/
+
+  >> mnli/multi_average/T6_A0.5: accuracy=0.8282
+
+############################################################
+#  Grid [33/72] | mnli | multi_average | T=6 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.7 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=2.4369  accuracy=0.7920  best=0.7920 (ep 1) *
+  Epoch 2/5  loss=1.4343  accuracy=0.8130  best=0.8130 (ep 2) *
+  Epoch 3/5  loss=0.9278  accuracy=0.8222  best=0.8222 (ep 3) *
+  Epoch 4/5  loss=0.5946  accuracy=0.8220  best=0.8222 (ep 3)
+  Epoch 5/5  loss=0.3920  accuracy=0.8250  best=0.8250 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8250)
+  Final validation accuracy: 0.8250
+  Saved to student/checkpoints/grid_multi_average_T6_A0.7/mnli/
+
+  >> mnli/multi_average/T6_A0.7: accuracy=0.8250
+
+############################################################
+#  Grid [34/72] | mnli | multi_average | T=9 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.3 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=9, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.5130  accuracy=0.7917  best=0.7917 (ep 1) *
+  Epoch 2/5  loss=0.9354  accuracy=0.8155  best=0.8155 (ep 2) *
+  Epoch 3/5  loss=0.6199  accuracy=0.8202  best=0.8202 (ep 3) *
+  Epoch 4/5  loss=0.3978  accuracy=0.8278  best=0.8278 (ep 4) *
+  Epoch 5/5  loss=0.2628  accuracy=0.8274  best=0.8278 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.8278)
+  Final validation accuracy: 0.8278
+  Saved to student/checkpoints/grid_multi_average_T9_A0.3/mnli/
+
+  >> mnli/multi_average/T9_A0.3: accuracy=0.8278
+
+############################################################
+#  Grid [35/72] | mnli | multi_average | T=9 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.5 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=9, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=2.0119  accuracy=0.7966  best=0.7966 (ep 1) *
+  Epoch 2/5  loss=1.2020  accuracy=0.8095  best=0.8095 (ep 2) *
+  Epoch 3/5  loss=0.7837  accuracy=0.8190  best=0.8190 (ep 3) *
+  Epoch 4/5  loss=0.5081  accuracy=0.8240  best=0.8240 (ep 4) *
+  Epoch 5/5  loss=0.3365  accuracy=0.8263  best=0.8263 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8263)
+  Final validation accuracy: 0.8263
+  Saved to student/checkpoints/grid_multi_average_T9_A0.5/mnli/
+
+  >> mnli/multi_average/T9_A0.5: accuracy=0.8263
+
+############################################################
+#  Grid [36/72] | mnli | multi_average | T=9 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.7 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+  Loaded roberta-large train logits: (392702, 3)
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=9, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=2.4887  accuracy=0.7911  best=0.7911 (ep 1) *
+  Epoch 2/5  loss=1.4570  accuracy=0.8157  best=0.8157 (ep 2) *
+  Epoch 3/5  loss=0.9469  accuracy=0.8244  best=0.8244 (ep 3) *
+  Epoch 4/5  loss=0.6095  accuracy=0.8261  best=0.8261 (ep 4) *
+  Epoch 5/5  loss=0.4054  accuracy=0.8267  best=0.8267 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8267)
+  Final validation accuracy: 0.8267
+  Saved to student/checkpoints/grid_multi_average_T9_A0.7/mnli/
+
+  >> mnli/multi_average/T9_A0.7: accuracy=0.8267
+
+############################################################
+#  Grid [37/72] | qqp | single_deberta | T=3 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.3 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=3, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.6009  f1=0.8422  best=0.8422 (ep 1) *
+  Epoch 2/5  loss=0.3366  f1=0.8652  best=0.8652 (ep 2) *
+  Epoch 3/5  loss=0.2107  f1=0.8698  best=0.8698 (ep 3) *
+  Epoch 4/5  loss=0.1393  f1=0.8742  best=0.8742 (ep 4) *
+  Epoch 5/5  loss=0.0967  f1=0.8764  best=0.8764 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8764)
+  Final validation f1: 0.8764
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.3/qqp/
+
+  >> qqp/single_deberta/T3_A0.3: f1=0.8764
+
+############################################################
+#  Grid [38/72] | qqp | single_deberta | T=3 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.5 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=3, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.7393  f1=0.8414  best=0.8414 (ep 1) *
+  Epoch 2/5  loss=0.3914  f1=0.8648  best=0.8648 (ep 2) *
+  Epoch 3/5  loss=0.2389  f1=0.8695  best=0.8695 (ep 3) *
+  Epoch 4/5  loss=0.1559  f1=0.8756  best=0.8756 (ep 4) *
+  Epoch 5/5  loss=0.1074  f1=0.8787  best=0.8787 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8787)
+  Final validation f1: 0.8787
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.5/qqp/
+
+  >> qqp/single_deberta/T3_A0.5: f1=0.8787
+
+############################################################
+#  Grid [39/72] | qqp | single_deberta | T=3 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.7 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=3, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.8728  f1=0.8416  best=0.8416 (ep 1) *
+  Epoch 2/5  loss=0.4412  f1=0.8636  best=0.8636 (ep 2) *
+  Epoch 3/5  loss=0.2633  f1=0.8740  best=0.8740 (ep 3) *
+  Epoch 4/5  loss=0.1651  f1=0.8762  best=0.8762 (ep 4) *
+  Epoch 5/5  loss=0.1113  f1=0.8786  best=0.8786 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8786)
+  Final validation f1: 0.8786
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.7/qqp/
+
+  >> qqp/single_deberta/T3_A0.7: f1=0.8786
+
+############################################################
+#  Grid [40/72] | qqp | single_deberta | T=6 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.3 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=6, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.7382  f1=0.8419  best=0.8419 (ep 1) *
+  Epoch 2/5  loss=0.3936  f1=0.8664  best=0.8664 (ep 2) *
+  Epoch 3/5  loss=0.2434  f1=0.8695  best=0.8695 (ep 3) *
+  Epoch 4/5  loss=0.1626  f1=0.8734  best=0.8734 (ep 4) *
+  Epoch 5/5  loss=0.1135  f1=0.8779  best=0.8779 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8779)
+  Final validation f1: 0.8779
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.3/qqp/
+
+  >> qqp/single_deberta/T6_A0.3: f1=0.8779
+
+############################################################
+#  Grid [41/72] | qqp | single_deberta | T=6 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.5 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=6, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.9536  f1=0.8438  best=0.8438 (ep 1) *
+  Epoch 2/5  loss=0.4760  f1=0.8662  best=0.8662 (ep 2) *
+  Epoch 3/5  loss=0.2896  f1=0.8726  best=0.8726 (ep 3) *
+  Epoch 4/5  loss=0.1875  f1=0.8758  best=0.8758 (ep 4) *
+  Epoch 5/5  loss=0.1287  f1=0.8787  best=0.8787 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8787)
+  Final validation f1: 0.8787
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.5/qqp/
+
+  >> qqp/single_deberta/T6_A0.5: f1=0.8787
+
+############################################################
+#  Grid [42/72] | qqp | single_deberta | T=6 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.7 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=6, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=1.1564  f1=0.8399  best=0.8399 (ep 1) *
+  Epoch 2/5  loss=0.5559  f1=0.8646  best=0.8646 (ep 2) *
+  Epoch 3/5  loss=0.3304  f1=0.8746  best=0.8746 (ep 3) *
+  Epoch 4/5  loss=0.2106  f1=0.8762  best=0.8762 (ep 4) *
+  Epoch 5/5  loss=0.1385  f1=0.8780  best=0.8780 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8780)
+  Final validation f1: 0.8780
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.7/qqp/
+
+  >> qqp/single_deberta/T6_A0.7: f1=0.8780
+
+############################################################
+#  Grid [43/72] | qqp | single_deberta | T=9 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.3 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=9, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.7789  f1=0.8425  best=0.8425 (ep 1) *
+  Epoch 2/5  loss=0.4101  f1=0.8628  best=0.8628 (ep 2) *
+  Epoch 3/5  loss=0.2533  f1=0.8688  best=0.8688 (ep 3) *
+  Epoch 4/5  loss=0.1669  f1=0.8755  best=0.8755 (ep 4) *
+  Epoch 5/5  loss=0.1172  f1=0.8776  best=0.8776 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8776)
+  Final validation f1: 0.8776
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.3/qqp/
+
+  >> qqp/single_deberta/T9_A0.3: f1=0.8776
+
+############################################################
+#  Grid [44/72] | qqp | single_deberta | T=9 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.5 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=9, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=1.0158  f1=0.8330  best=0.8330 (ep 1) *
+  Epoch 2/5  loss=0.5026  f1=0.8638  best=0.8638 (ep 2) *
+  Epoch 3/5  loss=0.3094  f1=0.8714  best=0.8714 (ep 3) *
+  Epoch 4/5  loss=0.1996  f1=0.8734  best=0.8734 (ep 4) *
+  Epoch 5/5  loss=0.1380  f1=0.8774  best=0.8774 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8774)
+  Final validation f1: 0.8774
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.5/qqp/
+
+  >> qqp/single_deberta/T9_A0.5: f1=0.8774
+
+############################################################
+#  Grid [45/72] | qqp | single_deberta | T=9 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.7 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=9, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=1.2397  f1=0.8408  best=0.8408 (ep 1) *
+  Epoch 2/5  loss=0.5841  f1=0.8645  best=0.8645 (ep 2) *
+  Epoch 3/5  loss=0.3483  f1=0.8691  best=0.8691 (ep 3) *
+  Epoch 4/5  loss=0.2200  f1=0.8753  best=0.8753 (ep 4) *
+  Epoch 5/5  loss=0.1472  f1=0.8787  best=0.8787 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8787)
+  Final validation f1: 0.8787
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.7/qqp/
+
+  >> qqp/single_deberta/T9_A0.7: f1=0.8787
+
+############################################################
+#  Grid [46/72] | qqp | multi_average | T=3 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.3 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=3, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.4611  f1=0.8447  best=0.8447 (ep 1) *
+  Epoch 2/5  loss=0.2528  f1=0.8652  best=0.8652 (ep 2) *
+  Epoch 3/5  loss=0.1606  f1=0.8704  best=0.8704 (ep 3) *
+  Epoch 4/5  loss=0.1082  f1=0.8783  best=0.8783 (ep 4) *
+  Epoch 5/5  loss=0.0781  f1=0.8786  best=0.8786 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8786)
+  Final validation f1: 0.8786
+  Saved to student/checkpoints/grid_multi_average_T3_A0.3/qqp/
+
+  >> qqp/multi_average/T3_A0.3: f1=0.8786
+
+############################################################
+#  Grid [47/72] | qqp | multi_average | T=3 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.5 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=3, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.5171  f1=0.8398  best=0.8398 (ep 1) *
+  Epoch 2/5  loss=0.2591  f1=0.8656  best=0.8656 (ep 2) *
+  Epoch 3/5  loss=0.1588  f1=0.8724  best=0.8724 (ep 3) *
+  Epoch 4/5  loss=0.1067  f1=0.8777  best=0.8777 (ep 4) *
+  Epoch 5/5  loss=0.0766  f1=0.8793  best=0.8793 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8793)
+  Final validation f1: 0.8793
+  Saved to student/checkpoints/grid_multi_average_T3_A0.5/qqp/
+
+  >> qqp/multi_average/T3_A0.5: f1=0.8793
+
+############################################################
+#  Grid [48/72] | qqp | multi_average | T=3 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.7 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=3, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.5685  f1=0.8401  best=0.8401 (ep 1) *
+  Epoch 2/5  loss=0.2650  f1=0.8666  best=0.8666 (ep 2) *
+  Epoch 3/5  loss=0.1557  f1=0.8718  best=0.8718 (ep 3) *
+  Epoch 4/5  loss=0.1013  f1=0.8784  best=0.8784 (ep 4) *
+  Epoch 5/5  loss=0.0702  f1=0.8798  best=0.8798 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8798)
+  Final validation f1: 0.8798
+  Saved to student/checkpoints/grid_multi_average_T3_A0.7/qqp/
+
+  >> qqp/multi_average/T3_A0.7: f1=0.8798
+
+############################################################
+#  Grid [49/72] | qqp | multi_average | T=6 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.3 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=6, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.5147  f1=0.8445  best=0.8445 (ep 1) *
+  Epoch 2/5  loss=0.2713  f1=0.8656  best=0.8656 (ep 2) *
+  Epoch 3/5  loss=0.1716  f1=0.8737  best=0.8737 (ep 3) *
+  Epoch 4/5  loss=0.1161  f1=0.8792  best=0.8792 (ep 4) *
+  Epoch 5/5  loss=0.0837  f1=0.8802  best=0.8802 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8802)
+  Final validation f1: 0.8802
+  Saved to student/checkpoints/grid_multi_average_T6_A0.3/qqp/
+
+  >> qqp/multi_average/T6_A0.3: f1=0.8802
+
+############################################################
+#  Grid [50/72] | qqp | multi_average | T=6 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.5 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=6, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.5983  f1=0.8494  best=0.8494 (ep 1) *
+  Epoch 2/5  loss=0.2874  f1=0.8667  best=0.8667 (ep 2) *
+  Epoch 3/5  loss=0.1753  f1=0.8740  best=0.8740 (ep 3) *
+  Epoch 4/5  loss=0.1172  f1=0.8783  best=0.8783 (ep 4) *
+  Epoch 5/5  loss=0.0835  f1=0.8793  best=0.8793 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8793)
+  Final validation f1: 0.8793
+  Saved to student/checkpoints/grid_multi_average_T6_A0.5/qqp/
+
+  >> qqp/multi_average/T6_A0.5: f1=0.8793
+
+############################################################
+#  Grid [51/72] | qqp | multi_average | T=6 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.7 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=6, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.6752  f1=0.8396  best=0.8396 (ep 1) *
+  Epoch 2/5  loss=0.3009  f1=0.8667  best=0.8667 (ep 2) *
+  Epoch 3/5  loss=0.1765  f1=0.8730  best=0.8730 (ep 3) *
+  Epoch 4/5  loss=0.1144  f1=0.8792  best=0.8792 (ep 4) *
+  Epoch 5/5  loss=0.0798  f1=0.8796  best=0.8796 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8796)
+  Final validation f1: 0.8796
+  Saved to student/checkpoints/grid_multi_average_T6_A0.7/qqp/
+
+  >> qqp/multi_average/T6_A0.7: f1=0.8796
+
+############################################################
+#  Grid [52/72] | qqp | multi_average | T=9 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.3 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=9, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.5279  f1=0.8462  best=0.8462 (ep 1) *
+  Epoch 2/5  loss=0.2766  f1=0.8670  best=0.8670 (ep 2) *
+  Epoch 3/5  loss=0.1729  f1=0.8728  best=0.8728 (ep 3) *
+  Epoch 4/5  loss=0.1177  f1=0.8776  best=0.8776 (ep 4) *
+  Epoch 5/5  loss=0.0851  f1=0.8775  best=0.8776 (ep 4)
+
+  Restoring best model from epoch 4 (f1=0.8776)
+  Final validation f1: 0.8776
+  Saved to student/checkpoints/grid_multi_average_T9_A0.3/qqp/
+
+  >> qqp/multi_average/T9_A0.3: f1=0.8776
+
+############################################################
+#  Grid [53/72] | qqp | multi_average | T=9 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.5 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=9, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.6186  f1=0.8492  best=0.8492 (ep 1) *
+  Epoch 2/5  loss=0.2929  f1=0.8679  best=0.8679 (ep 2) *
+  Epoch 3/5  loss=0.1785  f1=0.8718  best=0.8718 (ep 3) *
+  Epoch 4/5  loss=0.1190  f1=0.8784  best=0.8784 (ep 4) *
+  Epoch 5/5  loss=0.0857  f1=0.8806  best=0.8806 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8806)
+  Final validation f1: 0.8806
+  Saved to student/checkpoints/grid_multi_average_T9_A0.5/qqp/
+
+  >> qqp/multi_average/T9_A0.5: f1=0.8806
+
+############################################################
+#  Grid [54/72] | qqp | multi_average | T=9 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.7 / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+  Loaded roberta-large train logits: (363846, 2)
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=9, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.6998  f1=0.8419  best=0.8419 (ep 1) *
+  Epoch 2/5  loss=0.3072  f1=0.8651  best=0.8651 (ep 2) *
+  Epoch 3/5  loss=0.1812  f1=0.8728  best=0.8728 (ep 3) *
+  Epoch 4/5  loss=0.1172  f1=0.8769  best=0.8769 (ep 4) *
+  Epoch 5/5  loss=0.0814  f1=0.8784  best=0.8784 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8784)
+  Final validation f1: 0.8784
+  Saved to student/checkpoints/grid_multi_average_T9_A0.7/qqp/
+
+  >> qqp/multi_average/T9_A0.7: f1=0.8784
+
+############################################################
+#  Grid [55/72] | mrpc | single_deberta | T=3 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.3 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=3, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.7193  f1=0.8955  best=0.8955 (ep 1) *
+  Epoch 2/5  loss=0.4027  f1=0.8916  best=0.8955 (ep 1)
+  Epoch 3/5  loss=0.2064  f1=0.8955  best=0.8955 (ep 3) *
+  Epoch 4/5  loss=0.1307  f1=0.8983  best=0.8983 (ep 4) *
+  Epoch 5/5  loss=0.0998  f1=0.8993  best=0.8993 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8993)
+  Final validation f1: 0.8993
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.3/mrpc/
+
+  >> mrpc/single_deberta/T3_A0.3: f1=0.8993
+
+############################################################
+#  Grid [56/72] | mrpc | single_deberta | T=3 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.5 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=3, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.8125  f1=0.8904  best=0.8904 (ep 1) *
+  Epoch 2/5  loss=0.4445  f1=0.8983  best=0.8983 (ep 2) *
+  Epoch 3/5  loss=0.2188  f1=0.9112  best=0.9112 (ep 3) *
+  Epoch 4/5  loss=0.1341  f1=0.9097  best=0.9112 (ep 3)
+  Epoch 5/5  loss=0.0955  f1=0.8995  best=0.9112 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.9112)
+  Final validation f1: 0.9112
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.5/mrpc/
+
+  >> mrpc/single_deberta/T3_A0.5: f1=0.9112
+
+############################################################
+#  Grid [57/72] | mrpc | single_deberta | T=3 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T3_A0.7 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=3, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.9071  f1=0.8752  best=0.8752 (ep 1) *
+  Epoch 2/5  loss=0.4517  f1=0.8969  best=0.8969 (ep 2) *
+  Epoch 3/5  loss=0.2111  f1=0.9016  best=0.9016 (ep 3) *
+  Epoch 4/5  loss=0.1165  f1=0.9064  best=0.9064 (ep 4) *
+  Epoch 5/5  loss=0.0867  f1=0.8944  best=0.9064 (ep 4)
+
+  Restoring best model from epoch 4 (f1=0.9064)
+  Final validation f1: 0.9064
+  Saved to student/checkpoints/grid_single_deberta_T3_A0.7/mrpc/
+
+  >> mrpc/single_deberta/T3_A0.7: f1=0.9064
+
+############################################################
+#  Grid [58/72] | mrpc | single_deberta | T=6 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.3 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=6, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.7799  f1=0.8804  best=0.8804 (ep 1) *
+  Epoch 2/5  loss=0.4310  f1=0.8920  best=0.8920 (ep 2) *
+  Epoch 3/5  loss=0.2265  f1=0.8987  best=0.8987 (ep 3) *
+  Epoch 4/5  loss=0.1351  f1=0.8963  best=0.8987 (ep 3)
+  Epoch 5/5  loss=0.1015  f1=0.8978  best=0.8987 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.8987)
+  Final validation f1: 0.8987
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.3/mrpc/
+
+  >> mrpc/single_deberta/T6_A0.3: f1=0.8987
+
+############################################################
+#  Grid [59/72] | mrpc | single_deberta | T=6 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.5 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=6, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.9051  f1=0.8912  best=0.8912 (ep 1) *
+  Epoch 2/5  loss=0.4431  f1=0.8931  best=0.8931 (ep 2) *
+  Epoch 3/5  loss=0.2151  f1=0.8978  best=0.8978 (ep 3) *
+  Epoch 4/5  loss=0.1328  f1=0.9122  best=0.9122 (ep 4) *
+  Epoch 5/5  loss=0.1021  f1=0.8970  best=0.9122 (ep 4)
+
+  Restoring best model from epoch 4 (f1=0.9122)
+  Final validation f1: 0.9122
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.5/mrpc/
+
+  >> mrpc/single_deberta/T6_A0.5: f1=0.9122
+
+############################################################
+#  Grid [60/72] | mrpc | single_deberta | T=6 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T6_A0.7 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=6, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=1.0183  f1=0.8807  best=0.8807 (ep 1) *
+  Epoch 2/5  loss=0.4763  f1=0.8943  best=0.8943 (ep 2) *
+  Epoch 3/5  loss=0.2180  f1=0.9037  best=0.9037 (ep 3) *
+  Epoch 4/5  loss=0.1385  f1=0.9037  best=0.9037 (ep 3)
+  Epoch 5/5  loss=0.0999  f1=0.9022  best=0.9037 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.9037)
+  Final validation f1: 0.9037
+  Saved to student/checkpoints/grid_single_deberta_T6_A0.7/mrpc/
+
+  >> mrpc/single_deberta/T6_A0.7: f1=0.9037
+
+############################################################
+#  Grid [61/72] | mrpc | single_deberta | T=9 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.3 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=9, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.7931  f1=0.8916  best=0.8916 (ep 1) *
+  Epoch 2/5  loss=0.4271  f1=0.8977  best=0.8977 (ep 2) *
+  Epoch 3/5  loss=0.2245  f1=0.8988  best=0.8988 (ep 3) *
+  Epoch 4/5  loss=0.1362  f1=0.9007  best=0.9007 (ep 4) *
+  Epoch 5/5  loss=0.1029  f1=0.8975  best=0.9007 (ep 4)
+
+  Restoring best model from epoch 4 (f1=0.9007)
+  Final validation f1: 0.9007
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.3/mrpc/
+
+  >> mrpc/single_deberta/T9_A0.3: f1=0.9007
+
+############################################################
+#  Grid [62/72] | mrpc | single_deberta | T=9 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.5 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=9, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.9245  f1=0.8859  best=0.8859 (ep 1) *
+  Epoch 2/5  loss=0.4528  f1=0.8923  best=0.8923 (ep 2) *
+  Epoch 3/5  loss=0.2218  f1=0.8900  best=0.8923 (ep 2)
+  Epoch 4/5  loss=0.1378  f1=0.9048  best=0.9048 (ep 4) *
+  Epoch 5/5  loss=0.1060  f1=0.8900  best=0.9048 (ep 4)
+
+  Restoring best model from epoch 4 (f1=0.9048)
+  Final validation f1: 0.9048
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.5/mrpc/
+
+  >> mrpc/single_deberta/T9_A0.5: f1=0.9048
+
+############################################################
+#  Grid [63/72] | mrpc | single_deberta | T=9 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_single_deberta_T9_A0.7 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=9, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=1.0621  f1=0.8897  best=0.8897 (ep 1) *
+  Epoch 2/5  loss=0.5040  f1=0.8919  best=0.8919 (ep 2) *
+  Epoch 3/5  loss=0.2339  f1=0.8976  best=0.8976 (ep 3) *
+  Epoch 4/5  loss=0.1398  f1=0.8929  best=0.8976 (ep 3)
+  Epoch 5/5  loss=0.0981  f1=0.8952  best=0.8976 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.8976)
+  Final validation f1: 0.8976
+  Saved to student/checkpoints/grid_single_deberta_T9_A0.7/mrpc/
+
+  >> mrpc/single_deberta/T9_A0.7: f1=0.8976
+
+############################################################
+#  Grid [64/72] | mrpc | multi_average | T=3 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.3 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=3, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.6521  f1=0.8954  best=0.8954 (ep 1) *
+  Epoch 2/5  loss=0.3527  f1=0.8977  best=0.8977 (ep 2) *
+  Epoch 3/5  loss=0.1891  f1=0.9033  best=0.9033 (ep 3) *
+  Epoch 4/5  loss=0.1184  f1=0.8837  best=0.9033 (ep 3)
+  Epoch 5/5  loss=0.0933  f1=0.8986  best=0.9033 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.9033)
+  Final validation f1: 0.9033
+  Saved to student/checkpoints/grid_multi_average_T3_A0.3/mrpc/
+
+  >> mrpc/multi_average/T3_A0.3: f1=0.9033
+
+############################################################
+#  Grid [65/72] | mrpc | multi_average | T=3 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.5 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=3, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.7031  f1=0.8920  best=0.8920 (ep 1) *
+  Epoch 2/5  loss=0.3462  f1=0.8973  best=0.8973 (ep 2) *
+  Epoch 3/5  loss=0.1752  f1=0.8911  best=0.8973 (ep 2)
+  Epoch 4/5  loss=0.1128  f1=0.8938  best=0.8973 (ep 2)
+  Epoch 5/5  loss=0.0914  f1=0.8945  best=0.8973 (ep 2)
+
+  Restoring best model from epoch 2 (f1=0.8973)
+  Final validation f1: 0.8973
+  Saved to student/checkpoints/grid_multi_average_T3_A0.5/mrpc/
+
+  >> mrpc/multi_average/T3_A0.5: f1=0.8973
+
+############################################################
+#  Grid [66/72] | mrpc | multi_average | T=3 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T3_A0.7 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=3, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.7269  f1=0.8826  best=0.8826 (ep 1) *
+  Epoch 2/5  loss=0.3327  f1=0.8915  best=0.8915 (ep 2) *
+  Epoch 3/5  loss=0.1639  f1=0.8970  best=0.8970 (ep 3) *
+  Epoch 4/5  loss=0.1013  f1=0.9037  best=0.9037 (ep 4) *
+  Epoch 5/5  loss=0.0773  f1=0.9067  best=0.9067 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.9067)
+  Final validation f1: 0.9067
+  Saved to student/checkpoints/grid_multi_average_T3_A0.7/mrpc/
+
+  >> mrpc/multi_average/T3_A0.7: f1=0.9067
+
+############################################################
+#  Grid [67/72] | mrpc | multi_average | T=6 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.3 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=6, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.6902  f1=0.8840  best=0.8840 (ep 1) *
+  Epoch 2/5  loss=0.3736  f1=0.8957  best=0.8957 (ep 2) *
+  Epoch 3/5  loss=0.1903  f1=0.8952  best=0.8957 (ep 2)
+  Epoch 4/5  loss=0.1176  f1=0.8889  best=0.8957 (ep 2)
+  Epoch 5/5  loss=0.0952  f1=0.8900  best=0.8957 (ep 2)
+
+  Restoring best model from epoch 2 (f1=0.8957)
+  Final validation f1: 0.8957
+  Saved to student/checkpoints/grid_multi_average_T6_A0.3/mrpc/
+
+  >> mrpc/multi_average/T6_A0.3: f1=0.8957
+
+############################################################
+#  Grid [68/72] | mrpc | multi_average | T=6 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.5 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=6, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.7564  f1=0.8761  best=0.8761 (ep 1) *
+  Epoch 2/5  loss=0.3609  f1=0.8799  best=0.8799 (ep 2) *
+  Epoch 3/5  loss=0.1804  f1=0.8874  best=0.8874 (ep 3) *
+  Epoch 4/5  loss=0.1168  f1=0.9029  best=0.9029 (ep 4) *
+  Epoch 5/5  loss=0.0927  f1=0.9000  best=0.9029 (ep 4)
+
+  Restoring best model from epoch 4 (f1=0.9029)
+  Final validation f1: 0.9029
+  Saved to student/checkpoints/grid_multi_average_T6_A0.5/mrpc/
+
+  >> mrpc/multi_average/T6_A0.5: f1=0.9029
+
+############################################################
+#  Grid [69/72] | mrpc | multi_average | T=6 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T6_A0.7 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=6, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.8268  f1=0.8897  best=0.8897 (ep 1) *
+  Epoch 2/5  loss=0.3640  f1=0.8968  best=0.8968 (ep 2) *
+  Epoch 3/5  loss=0.1733  f1=0.9076  best=0.9076 (ep 3) *
+  Epoch 4/5  loss=0.1101  f1=0.8911  best=0.9076 (ep 3)
+  Epoch 5/5  loss=0.0810  f1=0.9060  best=0.9076 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.9076)
+  Final validation f1: 0.9076
+  Saved to student/checkpoints/grid_multi_average_T6_A0.7/mrpc/
+
+  >> mrpc/multi_average/T6_A0.7: f1=0.9076
+
+############################################################
+#  Grid [70/72] | mrpc | multi_average | T=9 | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.3 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=9, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.7033  f1=0.8874  best=0.8874 (ep 1) *
+  Epoch 2/5  loss=0.3645  f1=0.8916  best=0.8916 (ep 2) *
+  Epoch 3/5  loss=0.1866  f1=0.8956  best=0.8956 (ep 3) *
+  Epoch 4/5  loss=0.1205  f1=0.8918  best=0.8956 (ep 3)
+  Epoch 5/5  loss=0.0929  f1=0.8911  best=0.8956 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.8956)
+  Final validation f1: 0.8956
+  Saved to student/checkpoints/grid_multi_average_T9_A0.3/mrpc/
+
+  >> mrpc/multi_average/T9_A0.3: f1=0.8956
+
+############################################################
+#  Grid [71/72] | mrpc | multi_average | T=9 | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.5 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=9, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.7786  f1=0.8829  best=0.8829 (ep 1) *
+  Epoch 2/5  loss=0.3646  f1=0.8973  best=0.8973 (ep 2) *
+  Epoch 3/5  loss=0.1809  f1=0.8867  best=0.8973 (ep 2)
+  Epoch 4/5  loss=0.1183  f1=0.8949  best=0.8973 (ep 2)
+  Epoch 5/5  loss=0.0967  f1=0.8970  best=0.8973 (ep 2)
+
+  Restoring best model from epoch 2 (f1=0.8973)
+  Final validation f1: 0.8973
+  Saved to student/checkpoints/grid_multi_average_T9_A0.5/mrpc/
+
+  >> mrpc/multi_average/T9_A0.5: f1=0.8973
+
+############################################################
+#  Grid [72/72] | mrpc | multi_average | T=9 | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: grid_multi_average_T9_A0.7 / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+  Loaded roberta-large train logits: (3668, 2)
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=9, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.8462  f1=0.8923  best=0.8923 (ep 1) *
+  Epoch 2/5  loss=0.3695  f1=0.8964  best=0.8964 (ep 2) *
+  Epoch 3/5  loss=0.1786  f1=0.9091  best=0.9091 (ep 3) *
+  Epoch 4/5  loss=0.1114  f1=0.8970  best=0.9091 (ep 3)
+  Epoch 5/5  loss=0.0840  f1=0.9030  best=0.9091 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.9091)
+  Final validation f1: 0.9091
+  Saved to student/checkpoints/grid_multi_average_T9_A0.7/mrpc/
+
+  >> mrpc/multi_average/T9_A0.7: f1=0.9091
+
+
+Results saved to experiments/results/grid_sweep/grid_sweep_results.json
+
+======================================================================
+  GRID SWEEP SUMMARY  (T rows × alpha columns)
+======================================================================
+
+  single_deberta  /  sst2  [accuracy]
+  T / alpha     0.3       0.5       0.7   
+  ----------------------------------------
+  T=3          0.9117    0.9128    0.9094 
+  T=6          0.9060    0.9117    0.9151 
+  T=9          0.9220    0.9128    0.9151 
+
+  single_deberta  /  mnli  [accuracy]
+  T / alpha     0.3       0.5       0.7   
+  ----------------------------------------
+  T=3          0.8256    0.8267    0.8272 
+  T=6          0.8296    0.8309    0.8321 
+  T=9          0.8289    0.8315    0.8323 
+
+  single_deberta  /  qqp  [f1]
+  T / alpha     0.3       0.5       0.7   
+  ----------------------------------------
+  T=3          0.8764    0.8787    0.8786 
+  T=6          0.8779    0.8787    0.8780 
+  T=9          0.8776    0.8774    0.8787 
+
+  single_deberta  /  mrpc  [f1]
+  T / alpha     0.3       0.5       0.7   
+  ----------------------------------------
+  T=3          0.8993    0.9112    0.9064 
+  T=6          0.8987    0.9122    0.9037 
+  T=9          0.9007    0.9048    0.8976 
+
+  multi_average  /  sst2  [accuracy]
+  T / alpha     0.3       0.5       0.7   
+  ----------------------------------------
+  T=3          0.9117    0.9255    0.9140 
+  T=6          0.9140    0.9140    0.9209 
+  T=9          0.9197    0.9094    0.9140 
+
+  multi_average  /  mnli  [accuracy]
+  T / alpha     0.3       0.5       0.7   
+  ----------------------------------------
+  T=3          0.8251    0.8270    0.8274 
+  T=6          0.8238    0.8282    0.8250 
+  T=9          0.8278    0.8263    0.8267 
+
+  multi_average  /  qqp  [f1]
+  T / alpha     0.3       0.5       0.7   
+  ----------------------------------------
+  T=3          0.8786    0.8793    0.8798 
+  T=6          0.8802    0.8793    0.8796 
+  T=9          0.8776    0.8806    0.8784 
+
+  multi_average  /  mrpc  [f1]
+  T / alpha     0.3       0.5       0.7   
+  ----------------------------------------
+  T=3          0.9033    0.8973    0.9067 
+  T=6          0.8957    0.9029    0.9076 
+  T=9          0.8956    0.8973    0.9091 

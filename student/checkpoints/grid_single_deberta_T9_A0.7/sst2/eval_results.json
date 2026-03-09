@@ -1,0 +1,8 @@
+{
+  "task": "sst2",
+  "strategy": "grid_single_deberta_T9_A0.7",
+  "temperature": 9,
+  "alpha": 0.7,
+  "best_epoch": 2,
+  "accuracy": 0.9151376146788991
+}

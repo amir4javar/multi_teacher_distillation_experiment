@@ -1,0 +1,9 @@
+{
+  "task": "mrpc",
+  "strategy": "grid_multi_average_T9_A0.3",
+  "temperature": 9,
+  "alpha": 0.3,
+  "best_epoch": 3,
+  "accuracy": 0.8480392156862745,
+  "f1": 0.8956228956228957
+}

@@ -1,0 +1,9 @@
+{
+  "task": "mrpc",
+  "strategy": "single_roberta-large",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 4,
+  "accuracy": 0.8651960784313726,
+  "f1": 0.907563025210084
+}

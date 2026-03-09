@@ -1,0 +1,345 @@
+
+############################################################
+#  SINGLE_BERT-LARGE / SST2
+############################################################
+
+============================================================
+  Distillation: single_bert-large / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.6833  accuracy=0.9037  best=0.9037 (ep 1) *
+  Epoch 2/5  loss=0.2404  accuracy=0.9037  best=0.9037 (ep 1)
+  Epoch 3/5  loss=0.1355  accuracy=0.9094  best=0.9094 (ep 3) *
+  Epoch 4/5  loss=0.0807  accuracy=0.9140  best=0.9140 (ep 4) *
+  Epoch 5/5  loss=0.0529  accuracy=0.9128  best=0.9140 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9140)
+  Final validation accuracy: 0.9140
+  Saved to student/checkpoints/single_bert-large/sst2/
+
+  >> single_bert-large/sst2: {'task': 'sst2', 'strategy': 'single_bert-large', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 4, 'accuracy': 0.9139908256880734}
+
+############################################################
+#  SINGLE_ROBERTA-LARGE / SST2
+############################################################
+
+============================================================
+  Distillation: single_roberta-large / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded roberta-large train logits: (67349, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.6479  accuracy=0.9037  best=0.9037 (ep 1) *
+  Epoch 2/5  loss=0.2481  accuracy=0.8979  best=0.9037 (ep 1)
+  Epoch 3/5  loss=0.1390  accuracy=0.9048  best=0.9048 (ep 3) *
+  Epoch 4/5  loss=0.0895  accuracy=0.9094  best=0.9094 (ep 4) *
+  Epoch 5/5  loss=0.0593  accuracy=0.9025  best=0.9094 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9094)
+  Final validation accuracy: 0.9094
+  Saved to student/checkpoints/single_roberta-large/sst2/
+
+  >> single_roberta-large/sst2: {'task': 'sst2', 'strategy': 'single_roberta-large', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 4, 'accuracy': 0.9094036697247706}
+
+############################################################
+#  SINGLE_DEBERTA-BASE / SST2
+############################################################
+
+============================================================
+  Distillation: single_deberta-base / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.7268  accuracy=0.9002  best=0.9002 (ep 1) *
+  Epoch 2/5  loss=0.2671  accuracy=0.9094  best=0.9094 (ep 2) *
+  Epoch 3/5  loss=0.1448  accuracy=0.9128  best=0.9128 (ep 3) *
+  Epoch 4/5  loss=0.0884  accuracy=0.9071  best=0.9128 (ep 3)
+  Epoch 5/5  loss=0.0589  accuracy=0.9128  best=0.9128 (ep 3)
+
+  Restoring best model from epoch 3 (accuracy=0.9128)
+  Final validation accuracy: 0.9128
+  Saved to student/checkpoints/single_deberta-base/sst2/
+
+  >> single_deberta-base/sst2: {'task': 'sst2', 'strategy': 'single_deberta-base', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 3, 'accuracy': 0.9128440366972477}
+
+############################################################
+#  SINGLE_BERT-LARGE / MNLI
+############################################################
+
+============================================================
+  Distillation: single_bert-large / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (392702, 3)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.7298  accuracy=0.7994  best=0.7994 (ep 1) *
+  Epoch 2/5  loss=1.0780  accuracy=0.8132  best=0.8132 (ep 2) *
+  Epoch 3/5  loss=0.7012  accuracy=0.8201  best=0.8201 (ep 3) *
+  Epoch 4/5  loss=0.4435  accuracy=0.8212  best=0.8212 (ep 4) *
+  Epoch 5/5  loss=0.2863  accuracy=0.8239  best=0.8239 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8239)
+  Final validation accuracy: 0.8239
+  Saved to student/checkpoints/single_bert-large/mnli/
+
+  >> single_bert-large/mnli: {'task': 'mnli', 'strategy': 'single_bert-large', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 5, 'accuracy': 0.8239429444727457}
+
+############################################################
+#  SINGLE_ROBERTA-LARGE / MNLI
+############################################################
+
+============================================================
+  Distillation: single_roberta-large / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded roberta-large train logits: (392702, 3)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.6040  accuracy=0.7929  best=0.7929 (ep 1) *
+  Epoch 2/5  loss=1.0139  accuracy=0.8088  best=0.8088 (ep 2) *
+  Epoch 3/5  loss=0.6747  accuracy=0.8225  best=0.8225 (ep 3) *
+  Epoch 4/5  loss=0.4329  accuracy=0.8270  best=0.8270 (ep 4) *
+  Epoch 5/5  loss=0.2930  accuracy=0.8260  best=0.8270 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.8270)
+  Final validation accuracy: 0.8270
+  Saved to student/checkpoints/single_roberta-large/mnli/
+
+  >> single_roberta-large/mnli: {'task': 'mnli', 'strategy': 'single_roberta-large', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 4, 'accuracy': 0.8269994905756495}
+
+############################################################
+#  SINGLE_DEBERTA-BASE / MNLI
+############################################################
+
+============================================================
+  Distillation: single_deberta-base / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.5679  accuracy=0.7942  best=0.7942 (ep 1) *
+  Epoch 2/5  loss=0.9566  accuracy=0.8186  best=0.8186 (ep 2) *
+  Epoch 3/5  loss=0.6233  accuracy=0.8233  best=0.8233 (ep 3) *
+  Epoch 4/5  loss=0.3996  accuracy=0.8239  best=0.8239 (ep 4) *
+  Epoch 5/5  loss=0.2665  accuracy=0.8267  best=0.8267 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8267)
+  Final validation accuracy: 0.8267
+  Saved to student/checkpoints/single_deberta-base/mnli/
+
+  >> single_deberta-base/mnli: {'task': 'mnli', 'strategy': 'single_deberta-base', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 5, 'accuracy': 0.8266938359653592}
+
+############################################################
+#  SINGLE_BERT-LARGE / QQP
+############################################################
+
+============================================================
+  Distillation: single_bert-large / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (363846, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.6476  f1=0.8435  best=0.8435 (ep 1) *
+  Epoch 2/5  loss=0.3394  f1=0.8651  best=0.8651 (ep 2) *
+  Epoch 3/5  loss=0.2102  f1=0.8714  best=0.8714 (ep 3) *
+  Epoch 4/5  loss=0.1391  f1=0.8746  best=0.8746 (ep 4) *
+  Epoch 5/5  loss=0.0984  f1=0.8757  best=0.8757 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8757)
+  Final validation f1: 0.8757
+  Saved to student/checkpoints/single_bert-large/qqp/
+
+  >> single_bert-large/qqp: {'task': 'qqp', 'strategy': 'single_bert-large', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 5, 'accuracy': 0.9076923076923077, 'f1': 0.8757408270626623}
+
+############################################################
+#  SINGLE_ROBERTA-LARGE / QQP
+############################################################
+
+============================================================
+  Distillation: single_roberta-large / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded roberta-large train logits: (363846, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.3001  f1=0.8453  best=0.8453 (ep 1) *
+  Epoch 2/5  loss=0.1742  f1=0.8574  best=0.8574 (ep 2) *
+  Epoch 3/5  loss=0.1332  f1=0.8677  best=0.8677 (ep 3) *
+  Epoch 4/5  loss=0.1111  f1=0.8721  best=0.8721 (ep 4) *
+  Epoch 5/5  loss=0.0979  f1=0.8721  best=0.8721 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8721)
+  Final validation f1: 0.8721
+  Saved to student/checkpoints/single_roberta-large/qqp/
+
+  >> single_roberta-large/qqp: {'task': 'qqp', 'strategy': 'single_roberta-large', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 5, 'accuracy': 0.9050952263170913, 'f1': 0.8721383584924522}
+
+############################################################
+#  SINGLE_DEBERTA-BASE / QQP
+############################################################
+
+============================================================
+  Distillation: single_deberta-base / qqp
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (363846, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 56855, warmup: 5685
+
+  Epoch 1/5  loss=0.7393  f1=0.8414  best=0.8414 (ep 1) *
+  Epoch 2/5  loss=0.3914  f1=0.8648  best=0.8648 (ep 2) *
+  Epoch 3/5  loss=0.2389  f1=0.8695  best=0.8695 (ep 3) *
+  Epoch 4/5  loss=0.1559  f1=0.8756  best=0.8756 (ep 4) *
+  Epoch 5/5  loss=0.1074  f1=0.8787  best=0.8787 (ep 5) *
+
+  Restoring best model from epoch 5 (f1=0.8787)
+  Final validation f1: 0.8787
+  Saved to student/checkpoints/single_deberta-base/qqp/
+
+  >> single_deberta-base/qqp: {'task': 'qqp', 'strategy': 'single_deberta-base', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 5, 'accuracy': 0.9097947069008162, 'f1': 0.8786800172981604}
+
+############################################################
+#  SINGLE_BERT-LARGE / MRPC
+############################################################
+
+============================================================
+  Distillation: single_bert-large / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (3668, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.6911  f1=0.8924  best=0.8924 (ep 1) *
+  Epoch 2/5  loss=0.3373  f1=0.8870  best=0.8924 (ep 1)
+  Epoch 3/5  loss=0.1786  f1=0.8968  best=0.8968 (ep 3) *
+  Epoch 4/5  loss=0.1154  f1=0.8990  best=0.8990 (ep 4) *
+  Epoch 5/5  loss=0.0952  f1=0.8941  best=0.8990 (ep 4)
+
+  Restoring best model from epoch 4 (f1=0.8990)
+  Final validation f1: 0.8990
+  Saved to student/checkpoints/single_bert-large/mrpc/
+
+  >> single_bert-large/mrpc: {'task': 'mrpc', 'strategy': 'single_bert-large', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 4, 'accuracy': 0.8529411764705882, 'f1': 0.898989898989899}
+
+############################################################
+#  SINGLE_ROBERTA-LARGE / MRPC
+############################################################
+
+============================================================
+  Distillation: single_roberta-large / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded roberta-large train logits: (3668, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.6591  f1=0.8660  best=0.8660 (ep 1) *
+  Epoch 2/5  loss=0.3434  f1=0.8946  best=0.8946 (ep 2) *
+  Epoch 3/5  loss=0.2019  f1=0.9013  best=0.9013 (ep 3) *
+  Epoch 4/5  loss=0.1500  f1=0.9076  best=0.9076 (ep 4) *
+  Epoch 5/5  loss=0.1251  f1=0.9000  best=0.9076 (ep 4)
+
+  Restoring best model from epoch 4 (f1=0.9076)
+  Final validation f1: 0.9076
+  Saved to student/checkpoints/single_roberta-large/mrpc/
+
+  >> single_roberta-large/mrpc: {'task': 'mrpc', 'strategy': 'single_roberta-large', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 4, 'accuracy': 0.8651960784313726, 'f1': 0.907563025210084}
+
+############################################################
+#  SINGLE_DEBERTA-BASE / MRPC
+############################################################
+
+============================================================
+  Distillation: single_deberta-base / mrpc
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (3668, 2)
+
+  T=3.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 575, warmup: 57
+
+  Epoch 1/5  loss=0.8125  f1=0.8904  best=0.8904 (ep 1) *
+  Epoch 2/5  loss=0.4445  f1=0.8983  best=0.8983 (ep 2) *
+  Epoch 3/5  loss=0.2188  f1=0.9112  best=0.9112 (ep 3) *
+  Epoch 4/5  loss=0.1341  f1=0.9097  best=0.9112 (ep 3)
+  Epoch 5/5  loss=0.0955  f1=0.8995  best=0.9112 (ep 3)
+
+  Restoring best model from epoch 3 (f1=0.9112)
+  Final validation f1: 0.9112
+  Saved to student/checkpoints/single_deberta-base/mrpc/
+
+  >> single_deberta-base/mrpc: {'task': 'mrpc', 'strategy': 'single_deberta-base', 'temperature': 3.0, 'alpha': 0.5, 'best_epoch': 3, 'accuracy': 0.8700980392156863, 'f1': 0.9112227805695142}
+
+
+======================================================================
+  SINGLE-TEACHER DISTILLATION RESULTS
+======================================================================
+  Teacher                Task     Metric     Value     
+  --------------------------------------------------
+  single_bert-large      mnli     accuracy   0.8239    
+  single_bert-large      mrpc     f1         0.8990    
+  single_bert-large      qqp      f1         0.8757    
+  single_bert-large      sst2     accuracy   0.9140    
+  single_deberta-base    mnli     accuracy   0.8267    
+  single_deberta-base    mrpc     f1         0.9112    
+  single_deberta-base    qqp      f1         0.8787    
+  single_deberta-base    sst2     accuracy   0.9128    
+  single_roberta-large   mnli     accuracy   0.8270    
+  single_roberta-large   mrpc     f1         0.9076    
+  single_roberta-large   qqp      f1         0.8721    
+  single_roberta-large   sst2     accuracy   0.9094    
+
+  Full results saved to student/checkpoints/single_teacher_summary.json

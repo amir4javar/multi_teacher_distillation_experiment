@@ -1,0 +1,392 @@
+  [INFO] Exp1 results not found at experiments/results/temperature_sweep/temperature_sweep_results.json.
+  [INFO] Falling back to T=6.0. Run run_temperature_sweep.py first for data-driven selection.
+
+======================================================================
+  EXPERIMENT 2: ALPHA SWEEP
+  Tasks:           ['sst2', 'mnli', 'qqp', 'mrpc']
+  Alphas:          [0.1, 0.3, 0.5, 0.7, 0.9]
+  Fixed temp:      T=6.0
+  Configs:         ['single_deberta', 'multi_average']
+  Total runs:      40
+======================================================================
+
+
+############################################################
+#  Exp2 | task=sst2 | config=single_deberta | alpha=0.1
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.1 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.1, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.4520  accuracy=0.9071  best=0.9071 (ep 1) *
+  Epoch 2/5  loss=0.1948  accuracy=0.8991  best=0.9071 (ep 1)
+  Epoch 3/5  loss=0.1125  accuracy=0.9071  best=0.9071 (ep 1)
+  Epoch 4/5  loss=0.0711  accuracy=0.9106  best=0.9106 (ep 4) *
+  Epoch 5/5  loss=0.0441  accuracy=0.9117  best=0.9117 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9117)
+  Final validation accuracy: 0.9117
+  Saved to student/checkpoints/exp2_single_deberta_A0.1/sst2/
+
+  >> sst2/single_deberta/A0.1: accuracy=0.9117
+
+############################################################
+#  Exp2 | task=sst2 | config=single_deberta | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.3 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.7479  accuracy=0.9060  best=0.9060 (ep 1) *
+  Epoch 2/5  loss=0.2714  accuracy=0.9048  best=0.9060 (ep 1)
+  Epoch 3/5  loss=0.1536  accuracy=0.9060  best=0.9060 (ep 1)
+  Epoch 4/5  loss=0.0948  accuracy=0.9037  best=0.9060 (ep 1)
+  Epoch 5/5  loss=0.0639  accuracy=0.9037  best=0.9060 (ep 1)
+
+  Restoring best model from epoch 1 (accuracy=0.9060)
+  Final validation accuracy: 0.9060
+  Saved to student/checkpoints/exp2_single_deberta_A0.3/sst2/
+
+  >> sst2/single_deberta/A0.3: accuracy=0.9060
+
+############################################################
+#  Exp2 | task=sst2 | config=single_deberta | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.5 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.0217  accuracy=0.9071  best=0.9071 (ep 1) *
+  Epoch 2/5  loss=0.3541  accuracy=0.9014  best=0.9071 (ep 1)
+  Epoch 3/5  loss=0.1901  accuracy=0.9083  best=0.9083 (ep 3) *
+  Epoch 4/5  loss=0.1154  accuracy=0.9060  best=0.9083 (ep 3)
+  Epoch 5/5  loss=0.0762  accuracy=0.9117  best=0.9117 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9117)
+  Final validation accuracy: 0.9117
+  Saved to student/checkpoints/exp2_single_deberta_A0.5/sst2/
+
+  >> sst2/single_deberta/A0.5: accuracy=0.9117
+
+############################################################
+#  Exp2 | task=sst2 | config=single_deberta | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.7 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.2912  accuracy=0.9060  best=0.9060 (ep 1) *
+  Epoch 2/5  loss=0.4169  accuracy=0.9014  best=0.9060 (ep 1)
+  Epoch 3/5  loss=0.2192  accuracy=0.9117  best=0.9117 (ep 3) *
+  Epoch 4/5  loss=0.1307  accuracy=0.9151  best=0.9151 (ep 4) *
+  Epoch 5/5  loss=0.0819  accuracy=0.9117  best=0.9151 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9151)
+  Final validation accuracy: 0.9151
+  Saved to student/checkpoints/exp2_single_deberta_A0.7/sst2/
+
+  >> sst2/single_deberta/A0.7: accuracy=0.9151
+
+############################################################
+#  Exp2 | task=sst2 | config=single_deberta | alpha=0.9
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.9 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.9, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.5605  accuracy=0.9037  best=0.9037 (ep 1) *
+  Epoch 2/5  loss=0.4852  accuracy=0.9048  best=0.9048 (ep 2) *
+  Epoch 3/5  loss=0.2454  accuracy=0.9151  best=0.9151 (ep 3) *
+  Epoch 4/5  loss=0.1392  accuracy=0.9106  best=0.9151 (ep 3)
+  Epoch 5/5  loss=0.0844  accuracy=0.9128  best=0.9151 (ep 3)
+
+  Restoring best model from epoch 3 (accuracy=0.9151)
+  Final validation accuracy: 0.9151
+  Saved to student/checkpoints/exp2_single_deberta_A0.9/sst2/
+
+  >> sst2/single_deberta/A0.9: accuracy=0.9151
+
+############################################################
+#  Exp2 | task=sst2 | config=multi_average | alpha=0.1
+############################################################
+
+============================================================
+  Distillation: exp2_multi_average_A0.1 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.1, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.4225  accuracy=0.9083  best=0.9083 (ep 1) *
+  Epoch 2/5  loss=0.1823  accuracy=0.9037  best=0.9083 (ep 1)
+  Epoch 3/5  loss=0.1048  accuracy=0.9083  best=0.9083 (ep 1)
+  Epoch 4/5  loss=0.0643  accuracy=0.9037  best=0.9083 (ep 1)
+  Epoch 5/5  loss=0.0391  accuracy=0.9083  best=0.9083 (ep 1)
+
+  Restoring best model from epoch 1 (accuracy=0.9083)
+  Final validation accuracy: 0.9083
+  Saved to student/checkpoints/exp2_multi_average_A0.1/sst2/
+
+  >> sst2/multi_average/A0.1: accuracy=0.9083
+
+############################################################
+#  Exp2 | task=sst2 | config=multi_average | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: exp2_multi_average_A0.3 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.6713  accuracy=0.9083  best=0.9083 (ep 1) *
+  Epoch 2/5  loss=0.2495  accuracy=0.9117  best=0.9117 (ep 2) *
+  Epoch 3/5  loss=0.1372  accuracy=0.9117  best=0.9117 (ep 2)
+  Epoch 4/5  loss=0.0848  accuracy=0.9140  best=0.9140 (ep 4) *
+  Epoch 5/5  loss=0.0555  accuracy=0.9117  best=0.9140 (ep 4)
+
+  Restoring best model from epoch 4 (accuracy=0.9140)
+  Final validation accuracy: 0.9140
+  Saved to student/checkpoints/exp2_multi_average_A0.3/sst2/
+
+  >> sst2/multi_average/A0.3: accuracy=0.9140
+
+############################################################
+#  Exp2 | task=sst2 | config=multi_average | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: exp2_multi_average_A0.5 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=0.9069  accuracy=0.8991  best=0.8991 (ep 1) *
+  Epoch 2/5  loss=0.3081  accuracy=0.9048  best=0.9048 (ep 2) *
+  Epoch 3/5  loss=0.1593  accuracy=0.9140  best=0.9140 (ep 3) *
+  Epoch 4/5  loss=0.0992  accuracy=0.9106  best=0.9140 (ep 3)
+  Epoch 5/5  loss=0.0608  accuracy=0.9106  best=0.9140 (ep 3)
+
+  Restoring best model from epoch 3 (accuracy=0.9140)
+  Final validation accuracy: 0.9140
+  Saved to student/checkpoints/exp2_multi_average_A0.5/sst2/
+
+  >> sst2/multi_average/A0.5: accuracy=0.9140
+
+############################################################
+#  Exp2 | task=sst2 | config=multi_average | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: exp2_multi_average_A0.7 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.1328  accuracy=0.9094  best=0.9094 (ep 1) *
+  Epoch 2/5  loss=0.3592  accuracy=0.9048  best=0.9094 (ep 1)
+  Epoch 3/5  loss=0.1867  accuracy=0.9106  best=0.9106 (ep 3) *
+  Epoch 4/5  loss=0.1092  accuracy=0.9083  best=0.9106 (ep 3)
+  Epoch 5/5  loss=0.0635  accuracy=0.9209  best=0.9209 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9209)
+  Final validation accuracy: 0.9209
+  Saved to student/checkpoints/exp2_multi_average_A0.7/sst2/
+
+  >> sst2/multi_average/A0.7: accuracy=0.9209
+
+############################################################
+#  Exp2 | task=sst2 | config=multi_average | alpha=0.9
+############################################################
+
+============================================================
+  Distillation: exp2_multi_average_A0.9 / sst2
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded bert-large train logits: (67349, 2)
+  Loaded roberta-large train logits: (67349, 2)
+  Loaded deberta-base train logits: (67349, 2)
+
+  T=6.0, alpha=0.9, epochs=5, lr=5e-05, batch=32
+  Total steps: 10525, warmup: 1052
+
+  Epoch 1/5  loss=1.3585  accuracy=0.9002  best=0.9002 (ep 1) *
+  Epoch 2/5  loss=0.4164  accuracy=0.9060  best=0.9060 (ep 2) *
+  Epoch 3/5  loss=0.2058  accuracy=0.9025  best=0.9060 (ep 2)
+  Epoch 4/5  loss=0.1204  accuracy=0.9140  best=0.9140 (ep 4) *
+  Epoch 5/5  loss=0.0673  accuracy=0.9186  best=0.9186 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.9186)
+  Final validation accuracy: 0.9186
+  Saved to student/checkpoints/exp2_multi_average_A0.9/sst2/
+
+  >> sst2/multi_average/A0.9: accuracy=0.9186
+
+############################################################
+#  Exp2 | task=mnli | config=single_deberta | alpha=0.1
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.1 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6.0, alpha=0.1, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=0.9457  accuracy=0.7944  best=0.7944 (ep 1) *
+  Epoch 2/5  loss=0.6227  accuracy=0.8149  best=0.8149 (ep 2) *
+  Epoch 3/5  loss=0.4162  accuracy=0.8202  best=0.8202 (ep 3) *
+  Epoch 4/5  loss=0.2653  accuracy=0.8201  best=0.8202 (ep 3)
+  Epoch 5/5  loss=0.1734  accuracy=0.8222  best=0.8222 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8222)
+  Final validation accuracy: 0.8222
+  Saved to student/checkpoints/exp2_single_deberta_A0.1/mnli/
+
+  >> mnli/single_deberta/A0.1: accuracy=0.8222
+
+############################################################
+#  Exp2 | task=mnli | config=single_deberta | alpha=0.3
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.3 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6.0, alpha=0.3, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.4580  accuracy=0.7917  best=0.7917 (ep 1) *
+  Epoch 2/5  loss=0.9015  accuracy=0.8148  best=0.8148 (ep 2) *
+  Epoch 3/5  loss=0.5955  accuracy=0.8231  best=0.8231 (ep 3) *
+  Epoch 4/5  loss=0.3888  accuracy=0.8286  best=0.8286 (ep 4) *
+  Epoch 5/5  loss=0.2644  accuracy=0.8296  best=0.8296 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8296)
+  Final validation accuracy: 0.8296
+  Saved to student/checkpoints/exp2_single_deberta_A0.3/mnli/
+
+  >> mnli/single_deberta/A0.3: accuracy=0.8296
+
+############################################################
+#  Exp2 | task=mnli | config=single_deberta | alpha=0.5
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.5 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6.0, alpha=0.5, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=1.9224  accuracy=0.7933  best=0.7933 (ep 1) *
+  Epoch 2/5  loss=1.1400  accuracy=0.8187  best=0.8187 (ep 2) *
+  Epoch 3/5  loss=0.7463  accuracy=0.8210  best=0.8210 (ep 3) *
+  Epoch 4/5  loss=0.4881  accuracy=0.8289  best=0.8289 (ep 4) *
+  Epoch 5/5  loss=0.3318  accuracy=0.8309  best=0.8309 (ep 5) *
+
+  Restoring best model from epoch 5 (accuracy=0.8309)
+  Final validation accuracy: 0.8309
+  Saved to student/checkpoints/exp2_single_deberta_A0.5/mnli/
+
+  >> mnli/single_deberta/A0.5: accuracy=0.8309
+
+############################################################
+#  Exp2 | task=mnli | config=single_deberta | alpha=0.7
+############################################################
+
+============================================================
+  Distillation: exp2_single_deberta_A0.7 / mnli
+  Device: cuda
+============================================================
+
+Loading teacher logits...
+  Loaded deberta-base train logits: (392702, 3)
+
+  T=6.0, alpha=0.7, epochs=5, lr=5e-05, batch=32
+  Total steps: 61360, warmup: 6136
+
+  Epoch 1/5  loss=2.3733  accuracy=0.7968  best=0.7968 (ep 1) *
+  Epoch 2/5  loss=1.3786  accuracy=0.8167  best=0.8167 (ep 2) *
+  Epoch 3/5  loss=0.8930  accuracy=0.8236  best=0.8236 (ep 3) *

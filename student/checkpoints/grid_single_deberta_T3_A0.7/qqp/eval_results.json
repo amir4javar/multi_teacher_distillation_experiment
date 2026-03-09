@@ -1,0 +1,9 @@
+{
+  "task": "qqp",
+  "strategy": "grid_single_deberta_T3_A0.7",
+  "temperature": 3,
+  "alpha": 0.7,
+  "best_epoch": 5,
+  "accuracy": 0.9094731634924561,
+  "f1": 0.8785989120339658
+}

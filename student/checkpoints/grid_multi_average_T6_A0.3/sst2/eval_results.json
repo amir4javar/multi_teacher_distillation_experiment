@@ -1,0 +1,8 @@
+{
+  "task": "sst2",
+  "strategy": "grid_multi_average_T6_A0.3",
+  "temperature": 6,
+  "alpha": 0.3,
+  "best_epoch": 4,
+  "accuracy": 0.9139908256880734
+}

@@ -1,0 +1,9 @@
+{
+  "task": "qqp",
+  "strategy": "single_roberta-large",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 5,
+  "accuracy": 0.9050952263170913,
+  "f1": 0.8721383584924522
+}

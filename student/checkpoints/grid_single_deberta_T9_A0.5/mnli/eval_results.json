@@ -1,0 +1,8 @@
+{
+  "task": "mnli",
+  "strategy": "grid_single_deberta_T9_A0.5",
+  "temperature": 9,
+  "alpha": 0.5,
+  "best_epoch": 5,
+  "accuracy": 0.8314824248599083
+}

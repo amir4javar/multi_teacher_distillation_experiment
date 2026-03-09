@@ -1,0 +1,32 @@
+# Model checkpoints (large binary files)
+teachers/checkpoints/*/best_model/
+student/checkpoints/*/*/best_model/
+*.bin
+*.safetensors
+
+# Precomputed logits
+data/soft_labels/**/*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment
+.env
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+claude_finished.txt
+claude_sessions.txt

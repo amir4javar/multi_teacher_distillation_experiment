@@ -1,0 +1,9 @@
+{
+  "task": "qqp",
+  "strategy": "learned",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 5,
+  "accuracy": 0.9105614642592135,
+  "f1": 0.8793701627969042
+}

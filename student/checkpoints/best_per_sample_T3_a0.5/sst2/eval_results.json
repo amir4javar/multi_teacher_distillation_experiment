@@ -1,0 +1,8 @@
+{
+  "task": "sst2",
+  "strategy": "best_per_sample",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 1,
+  "accuracy": 0.9094036697247706
+}

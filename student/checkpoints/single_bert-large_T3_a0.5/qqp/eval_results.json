@@ -1,0 +1,9 @@
+{
+  "task": "qqp",
+  "strategy": "single_bert-large",
+  "temperature": 3.0,
+  "alpha": 0.5,
+  "best_epoch": 5,
+  "accuracy": 0.9076923076923077,
+  "f1": 0.8757408270626623
+}

@@ -1,0 +1,8 @@
+{
+  "task": "mnli",
+  "strategy": "grid_multi_average_T9_A0.3",
+  "temperature": 9,
+  "alpha": 0.3,
+  "best_epoch": 4,
+  "accuracy": 0.8278145695364238
+}
